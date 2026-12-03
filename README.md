@@ -1,6 +1,6 @@
 # RBVP-RAC reproducibility artifact
 
-This private review artifact accompanies the V4.1.0 RBVP-RAC evaluation. It contains the original protocol source and experiment configurations, five historical campaigns, and the supplemental Raspberry Pi experiments. It also includes measurements that failed, timed out, or fell outside a nominal threshold.
+This reproducibility artifact accompanies the V4.1.0 RBVP-RAC evaluation. It contains the original protocol source and experiment configurations, five historical campaigns, and the supplemental Raspberry Pi experiments. It also includes measurements that failed, timed out, or fell outside a nominal threshold.
 
 | What to inspect | Location |
 |---|---|
@@ -22,4 +22,3 @@ python -B tools/verify_artifact.py
 
 Result files include campaign configurations, environment records, raw observations, summaries, and execution logs. File-level provenance identifies byte-preserved originals, redacted copies, and replay adapters. The package excludes the manuscript, personal host details, SSH/TLS keys, and generated credential secrets. Set up fresh, synthetic lab identities for a hardware replay. Obtain third-party ToN_IoT traces separately from the [official dataset project](https://research.unsw.edu.au/projects/toniot-datasets).
 
-Use the artifact for manuscript review. Keep repository access restricted while the manuscript is under review.
