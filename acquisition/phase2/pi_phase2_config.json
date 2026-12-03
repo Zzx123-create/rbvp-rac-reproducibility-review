@@ -1,0 +1,83 @@
+{
+  "original_package_version": "4.1.0",
+  "manifest_sha256": "6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2",
+  "paper_config_sha256": "8c194589bf2c786a9028d54e27ef0b208320ab3453a256d4434cc4942e172147",
+  "verified_original_files": 72,
+  "core_file_sha256": {
+    "src/ssi_rac/__init__.py": "e8912f2be72201654069ff3868ad5ea46f4cbf609dd6223ef851c8ba778d8278",
+    "src/ssi_rac/access_control.py": "11b80296c802269e85bae68b05b6d9afccc24c4143cf34461654e0707bb89c16",
+    "src/ssi_rac/analyze.py": "61d66cb776c6e7f0e99a55c35feff9c53c8095f6b056103c7d5f1189b0fb7c19",
+    "src/ssi_rac/anoncreds_system.py": "c967c6c333b3f1d6fafc406ba88b7e02484a2c7f06e709a1e3489517b5f70a3b",
+    "src/ssi_rac/core.py": "0a62ce19eb9a3c599634a3ae5cdb574903c560e09e44b525732190d9610b7a29",
+    "src/ssi_rac/experiments.py": "1b097e02b552556d3367006091412a15cb1ff00f43ab466860e482f04032f8cd",
+    "src/ssi_rac/extended_experiments.py": "54b9a3acabaac5bd60151ea2b7453308dc3cedf980f48ca23a7de234b6ead7d7",
+    "src/ssi_rac/lifecycle_child.py": "6ab87ab456ca09b8eca346c822b893870b73f4ea6608d24df04b31994f1a0d30",
+    "src/ssi_rac/revocation_child.py": "03aa089b823f65ad3e9c0fe07b17c62692812832d05ea8801f06d4c4e8b2e94b",
+    "src/ssi_rac/risk.py": "f0d680470e8637493ad499e35a6b674fee7f663505bee333379d289f60990dd7",
+    "src/ssi_rac/simulation.py": "8167b73548efe0a299bef908fdcdacdbc636e6030e5b8186021b6295673f0121",
+    "src/ssi_rac/trace_risk.py": "3141f6acf4622f2e4be1c825ac3ae90e545783a293618509786f5cdadd675b42",
+    "src/ssi_rac/variants.py": "64eeb34b4703216b87924ea355635baa7bf6ed5054e7be8d3eb696ce5c4540fd"
+  },
+  "phase1_source": "/home/lab/RBVP_RAC/phase1_20261202_7zj3k2/source",
+  "rsrc": "sensor/temperature",
+  "action": "read",
+  "campaigns": 5,
+  "profile": {
+    "attributes_per_vc": [
+      8,
+      16,
+      32,
+      64,
+      120
+    ],
+    "access_counts": [
+      1,
+      5,
+      10,
+      20,
+      50
+    ],
+    "warmup": 5,
+    "repetitions": 30,
+    "revocation_capacity": 1000
+  },
+  "schemes": [
+    "full_rbvp_each_access",
+    "adaptive_pop_dual"
+  ],
+  "seed": 20260712,
+  "holder_count_per_env": 2,
+  "used_holder_index": 0,
+  "disclosed_per_vc": [
+    2,
+    4,
+    3
+  ],
+  "schema_total_attrs": [
+    24,
+    48,
+    96,
+    192,
+    360
+  ],
+  "context_risk_bp": 1000,
+  "risk_level": "low",
+  "risk_ema_history_alpha": 0.4,
+  "risk_ema_current_eta": 0.6,
+  "risk_thresholds": [
+    0.3,
+    0.6,
+    0.8
+  ],
+  "ttl": {
+    "min_s": 5,
+    "max_s": 60,
+    "beta": 2
+  },
+  "reuse_e1_for_e2_8_attrs": true,
+  "serial_rounds": true,
+  "p95": "nearest rank",
+  "ci95": "bootstrap resample complete rounds for estimate",
+  "minimum_free_disk_bytes": 67108864,
+  "clock": "system wall clock checks; perf_counter_ns/process_time_ns for measurement"
+}

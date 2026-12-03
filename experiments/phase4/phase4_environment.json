@@ -1,0 +1,560 @@
+{
+  "pi_disk_free_before_bytes": 156753920,
+  "remote_p3": "/home/lab/RBVP_RAC/phase3_20261202_TTiZUc",
+  "pi_preflight": "156753920\ndrwx------ 7 along along  4096 Dec  2 19:43 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc\n-rw------- 1 along along 21953 Dec  2 19:41 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc/holder.json\ndrwx------ 2 along along  4096 Dec  2 19:42 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc/tls\n6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2  /home/lab/RBVP_RAC/phase1_20261202_7zj3k2/ORIGINAL.sha256\naarch64\nPython 3.11.2\n",
+  "gateway": "192.0.2.20:19443",
+  "registry": "127.0.0.1:19444",
+  "source_manifest_sha256": "6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2",
+  "windows": {
+    "node": "lab",
+    "os": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "board_model": "",
+    "python": "3.12.14",
+    "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+    "cpus": 16,
+    "memory_bytes": 29734412288,
+    "process_cpu_s": 0.328125,
+    "process_rss_bytes": 34795520,
+    "packages": {
+      "anoncreds": "0.2.3",
+      "cryptography": "46.0.3",
+      "psutil": "7.1.3",
+      "scikit-learn": "1.7.2"
+    }
+  },
+  "blocks": [
+    {
+      "kind": "experiment_block",
+      "mono_ns": 383945208509800,
+      "utc_ns": 1796234382297570800,
+      "sample_ns": 1200,
+      "name": "pilot",
+      "pi_phase4_dir": "/home/lab/RBVP_RAC/phase4_vsbyhx",
+      "trials": 30,
+      "hard_target_holders": 15,
+      "block": "pilot",
+      "origin": "operator"
+    },
+    {
+      "kind": "pi_transfer",
+      "mono_ns": 383960092693000,
+      "utc_ns": 1796234397182541900,
+      "sample_ns": 1800,
+      "verified": "input.tar.gz: OK\n155492352\n",
+      "block": "pilot",
+      "origin": "operator"
+    },
+    {
+      "kind": "win_perf_counter_calibration",
+      "mono_ns": 383961618813550,
+      "utc_ns": 1796234398708200200,
+      "sample_ns": 1300,
+      "gateway": {
+        "offset_lower_ns": -160950,
+        "offset_upper_ns": 154200,
+        "probe_count": 16
+      },
+      "rm": {
+        "offset_lower_ns": -160400,
+        "offset_upper_ns": 151200,
+        "probe_count": 16
+      },
+      "block": "pilot",
+      "origin": "operator"
+    },
+    {
+      "kind": "services_stopped",
+      "mono_ns": 384290619085500,
+      "utc_ns": 1796234727708377700,
+      "sample_ns": 1800,
+      "pids": [
+        57328,
+        29608
+      ],
+      "block": "pilot",
+      "origin": "operator"
+    },
+    {
+      "kind": "pi_worker_ready",
+      "free_bytes": 155492352,
+      "windows_received_mono_ns": 383961555731400,
+      "block": "pilot",
+      "origin": "pi"
+    },
+    {
+      "kind": "pi_environment",
+      "trial_id": "pilot-001",
+      "pi": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.618815592,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "gateway": {
+        "node": "lab",
+        "os": "Windows-11-10.0.26300-SP0",
+        "architecture": "AMD64",
+        "board_model": "",
+        "python": "3.12.14",
+        "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+        "cpus": 16,
+        "memory_bytes": 29734412288,
+        "process_cpu_s": 0.328125,
+        "process_rss_bytes": 43249664,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": "7.1.3",
+          "scikit-learn": "1.7.2"
+        },
+        "observed_client_ip": "192.0.2.10",
+        "role": "Verifier/PDP/PEP",
+        "windows_registry": {
+          "node": "lab",
+          "os": "Windows-11-10.0.26300-SP0",
+          "architecture": "AMD64",
+          "board_model": "",
+          "python": "3.12.14",
+          "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+          "cpus": 16,
+          "memory_bytes": 29734412288,
+          "process_cpu_s": 13.1875,
+          "process_rss_bytes": 45838336,
+          "packages": {
+            "anoncreds": "0.2.3",
+            "cryptography": "46.0.3",
+            "psutil": "7.1.3",
+            "scikit-learn": "1.7.2"
+          },
+          "tcp_peer_ip": "127.0.0.1",
+          "lab_events_enabled": true
+        },
+        "registry_mode": "loopback_mtls_lookup_before_auth_and_poll",
+        "registry_poll_s": 0.5,
+        "max_stale_s": 3.0,
+        "lab_events_enabled": false
+      },
+      "protocol": "TLSv1.3",
+      "windows_received_mono_ns": 383962682997200,
+      "block": "pilot",
+      "origin": "pi"
+    },
+    {
+      "kind": "experiment_block",
+      "mono_ns": 384291280751200,
+      "utc_ns": 1796234728370369600,
+      "sample_ns": 1000,
+      "name": "round1",
+      "pi_phase4_dir": "/home/lab/RBVP_RAC/phase4_2kvm4h",
+      "trials": 92,
+      "hard_target_holders": 50,
+      "block": "round1",
+      "origin": "operator"
+    },
+    {
+      "kind": "pi_transfer",
+      "mono_ns": 384324780583700,
+      "utc_ns": 1796234761870502000,
+      "sample_ns": 1400,
+      "verified": "input.tar.gz: OK\n153370624\n",
+      "block": "round1",
+      "origin": "operator"
+    },
+    {
+      "kind": "win_perf_counter_calibration",
+      "mono_ns": 384325701479150,
+      "utc_ns": 1796234762791084500,
+      "sample_ns": 500,
+      "gateway": {
+        "offset_lower_ns": -157700,
+        "offset_upper_ns": 141800,
+        "probe_count": 16
+      },
+      "rm": {
+        "offset_lower_ns": -170700,
+        "offset_upper_ns": 147050,
+        "probe_count": 16
+      },
+      "block": "round1",
+      "origin": "operator"
+    },
+    {
+      "kind": "services_stopped",
+      "mono_ns": 385015120501950,
+      "utc_ns": 1796235452209445800,
+      "sample_ns": 1500,
+      "pids": [
+        36140,
+        57896
+      ],
+      "block": "round1",
+      "origin": "operator"
+    },
+    {
+      "kind": "pi_worker_ready",
+      "free_bytes": 153370624,
+      "windows_received_mono_ns": 384325640562600,
+      "block": "round1",
+      "origin": "pi"
+    },
+    {
+      "kind": "pi_environment",
+      "trial_id": "round1-001",
+      "pi": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.620803959,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "gateway": {
+        "node": "lab",
+        "os": "Windows-11-10.0.26300-SP0",
+        "architecture": "AMD64",
+        "board_model": "",
+        "python": "3.12.14",
+        "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+        "cpus": 16,
+        "memory_bytes": 29734412288,
+        "process_cpu_s": 0.28125,
+        "process_rss_bytes": 43180032,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": "7.1.3",
+          "scikit-learn": "1.7.2"
+        },
+        "observed_client_ip": "192.0.2.10",
+        "role": "Verifier/PDP/PEP",
+        "windows_registry": {
+          "node": "lab",
+          "os": "Windows-11-10.0.26300-SP0",
+          "architecture": "AMD64",
+          "board_model": "",
+          "python": "3.12.14",
+          "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+          "cpus": 16,
+          "memory_bytes": 29734412288,
+          "process_cpu_s": 31.875,
+          "process_rss_bytes": 46006272,
+          "packages": {
+            "anoncreds": "0.2.3",
+            "cryptography": "46.0.3",
+            "psutil": "7.1.3",
+            "scikit-learn": "1.7.2"
+          },
+          "tcp_peer_ip": "127.0.0.1",
+          "lab_events_enabled": true
+        },
+        "registry_mode": "loopback_mtls_lookup_before_auth_and_poll",
+        "registry_poll_s": 0.5,
+        "max_stale_s": 3.0,
+        "lab_events_enabled": false
+      },
+      "protocol": "TLSv1.3",
+      "windows_received_mono_ns": 384326119957100,
+      "block": "round1",
+      "origin": "pi"
+    },
+    {
+      "kind": "experiment_block",
+      "mono_ns": 385015697845900,
+      "utc_ns": 1796235452787255000,
+      "sample_ns": 1000,
+      "name": "round2",
+      "pi_phase4_dir": "/home/lab/RBVP_RAC/phase4_rj92QO",
+      "trials": 92,
+      "hard_target_holders": 50,
+      "block": "round2",
+      "origin": "operator"
+    },
+    {
+      "kind": "pi_transfer",
+      "mono_ns": 385042185414850,
+      "utc_ns": 1796235479274861800,
+      "sample_ns": 1700,
+      "verified": "input.tar.gz: OK\n151248896\n",
+      "block": "round2",
+      "origin": "operator"
+    },
+    {
+      "kind": "win_perf_counter_calibration",
+      "mono_ns": 385043127699900,
+      "utc_ns": 1796235480216879900,
+      "sample_ns": 2000,
+      "gateway": {
+        "offset_lower_ns": -155600,
+        "offset_upper_ns": 150900,
+        "probe_count": 16
+      },
+      "rm": {
+        "offset_lower_ns": -203350,
+        "offset_upper_ns": 175250,
+        "probe_count": 16
+      },
+      "block": "round2",
+      "origin": "operator"
+    },
+    {
+      "kind": "services_stopped",
+      "mono_ns": 385733018487000,
+      "utc_ns": 1796236170108198700,
+      "sample_ns": 1600,
+      "pids": [
+        33568,
+        39372
+      ],
+      "block": "round2",
+      "origin": "operator"
+    },
+    {
+      "kind": "pi_worker_ready",
+      "free_bytes": 151248896,
+      "windows_received_mono_ns": 385043066898900,
+      "block": "round2",
+      "origin": "pi"
+    },
+    {
+      "kind": "pi_environment",
+      "trial_id": "round2-001",
+      "pi": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.621656202,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "gateway": {
+        "node": "lab",
+        "os": "Windows-11-10.0.26300-SP0",
+        "architecture": "AMD64",
+        "board_model": "",
+        "python": "3.12.14",
+        "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+        "cpus": 16,
+        "memory_bytes": 29734412288,
+        "process_cpu_s": 0.3125,
+        "process_rss_bytes": 43253760,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": "7.1.3",
+          "scikit-learn": "1.7.2"
+        },
+        "observed_client_ip": "192.0.2.10",
+        "role": "Verifier/PDP/PEP",
+        "windows_registry": {
+          "node": "lab",
+          "os": "Windows-11-10.0.26300-SP0",
+          "architecture": "AMD64",
+          "board_model": "",
+          "python": "3.12.14",
+          "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+          "cpus": 16,
+          "memory_bytes": 29734412288,
+          "process_cpu_s": 24.734375,
+          "process_rss_bytes": 46264320,
+          "packages": {
+            "anoncreds": "0.2.3",
+            "cryptography": "46.0.3",
+            "psutil": "7.1.3",
+            "scikit-learn": "1.7.2"
+          },
+          "tcp_peer_ip": "127.0.0.1",
+          "lab_events_enabled": true
+        },
+        "registry_mode": "loopback_mtls_lookup_before_auth_and_poll",
+        "registry_poll_s": 0.5,
+        "max_stale_s": 3.0,
+        "lab_events_enabled": false
+      },
+      "protocol": "TLSv1.3",
+      "windows_received_mono_ns": 385043409363200,
+      "block": "round2",
+      "origin": "pi"
+    },
+    {
+      "kind": "experiment_block",
+      "mono_ns": 385733605805650,
+      "utc_ns": 1796236170695260200,
+      "sample_ns": 1100,
+      "name": "round3",
+      "pi_phase4_dir": "/home/lab/RBVP_RAC/phase4_OyLoPx",
+      "trials": 92,
+      "hard_target_holders": 50,
+      "block": "round3",
+      "origin": "operator"
+    },
+    {
+      "kind": "pi_transfer",
+      "mono_ns": 385760840353250,
+      "utc_ns": 1796236197929800800,
+      "sample_ns": 900,
+      "verified": "input.tar.gz: OK\n149127168\n",
+      "block": "round3",
+      "origin": "operator"
+    },
+    {
+      "kind": "win_perf_counter_calibration",
+      "mono_ns": 385761776415850,
+      "utc_ns": 1796236198866028400,
+      "sample_ns": 700,
+      "gateway": {
+        "offset_lower_ns": -157400,
+        "offset_upper_ns": 152750,
+        "probe_count": 16
+      },
+      "rm": {
+        "offset_lower_ns": -201600,
+        "offset_upper_ns": 174750,
+        "probe_count": 16
+      },
+      "block": "round3",
+      "origin": "operator"
+    },
+    {
+      "kind": "services_stopped",
+      "mono_ns": 386452432409600,
+      "utc_ns": 1796236889521814500,
+      "sample_ns": 1400,
+      "pids": [
+        47720,
+        55620
+      ],
+      "block": "round3",
+      "origin": "operator"
+    },
+    {
+      "kind": "pi_worker_ready",
+      "free_bytes": 149127168,
+      "windows_received_mono_ns": 385761713199400,
+      "block": "round3",
+      "origin": "pi"
+    },
+    {
+      "kind": "pi_environment",
+      "trial_id": "round3-001",
+      "pi": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.617083181,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "gateway": {
+        "node": "lab",
+        "os": "Windows-11-10.0.26300-SP0",
+        "architecture": "AMD64",
+        "board_model": "",
+        "python": "3.12.14",
+        "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+        "cpus": 16,
+        "memory_bytes": 29734412288,
+        "process_cpu_s": 0.34375,
+        "process_rss_bytes": 43012096,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": "7.1.3",
+          "scikit-learn": "1.7.2"
+        },
+        "observed_client_ip": "192.0.2.10",
+        "role": "Verifier/PDP/PEP",
+        "windows_registry": {
+          "node": "lab",
+          "os": "Windows-11-10.0.26300-SP0",
+          "architecture": "AMD64",
+          "board_model": "",
+          "python": "3.12.14",
+          "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+          "cpus": 16,
+          "memory_bytes": 29734412288,
+          "process_cpu_s": 25.6875,
+          "process_rss_bytes": 46518272,
+          "packages": {
+            "anoncreds": "0.2.3",
+            "cryptography": "46.0.3",
+            "psutil": "7.1.3",
+            "scikit-learn": "1.7.2"
+          },
+          "tcp_peer_ip": "127.0.0.1",
+          "lab_events_enabled": true
+        },
+        "registry_mode": "loopback_mtls_lookup_before_auth_and_poll",
+        "registry_poll_s": 0.5,
+        "max_stale_s": 3.0,
+        "lab_events_enabled": false
+      },
+      "protocol": "TLSv1.3",
+      "windows_received_mono_ns": 385762162457500,
+      "block": "round3",
+      "origin": "pi"
+    }
+  ],
+  "analysis_host_clocks": {
+    "perf_counter": {
+      "implementation": "QueryPerformanceCounter()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-07
+    },
+    "monotonic": {
+      "implementation": "GetTickCount64()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 0.015625
+    },
+    "time": {
+      "implementation": "GetSystemTimeAsFileTime()",
+      "monotonic": false,
+      "adjustable": true,
+      "resolution": 0.015625
+    }
+  }
+}

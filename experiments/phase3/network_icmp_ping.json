@@ -1,0 +1,5 @@
+{
+  "exit_code": 0,
+  "stdout": "PING 192.0.2.20 (192.0.2.20) 56(84) bytes of data.\n64 bytes from 192.0.2.20: icmp_seq=1 ttl=128 time=0.603 ms\n64 bytes from 192.0.2.20: icmp_seq=2 ttl=128 time=0.541 ms\n64 bytes from 192.0.2.20: icmp_seq=3 ttl=128 time=0.754 ms\n64 bytes from 192.0.2.20: icmp_seq=4 ttl=128 time=0.814 ms\n64 bytes from 192.0.2.20: icmp_seq=5 ttl=128 time=0.756 ms\n64 bytes from 192.0.2.20: icmp_seq=6 ttl=128 time=0.622 ms\n64 bytes from 192.0.2.20: icmp_seq=7 ttl=128 time=0.624 ms\n64 bytes from 192.0.2.20: icmp_seq=8 ttl=128 time=0.705 ms\n64 bytes from 192.0.2.20: icmp_seq=9 ttl=128 time=0.617 ms\n64 bytes from 192.0.2.20: icmp_seq=10 ttl=128 time=0.633 ms\n\n--- 192.0.2.20 ping statistics ---\n10 packets transmitted, 10 received, 0% packet loss, time 9202ms\nrtt min/avg/max/mdev = 0.541/0.666/0.814/0.081 ms\n",
+  "stderr": ""
+}

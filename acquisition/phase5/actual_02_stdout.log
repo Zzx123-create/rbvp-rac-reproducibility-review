@@ -1,0 +1,27 @@
+Preflight passed; Raspberry Pi 142.6 MiB free
+{"run": "pilot_A_10", "valid": true, "ready": 10, "restored": 9, "old_accepted": 0}
+{"run": "pilot_A_50", "valid": true, "ready": 50, "restored": 49, "old_accepted": 0}
+{"run": "pilot_A_100", "valid": true, "ready": 100, "restored": 99, "old_accepted": 0}
+{"run": "pilot_B_0", "valid": true, "scheduled_events": 0, "demands": 560}
+{"run": "pilot_B_6", "valid": true, "scheduled_events": 3, "demands": 360}
+{"run": "A_1_50", "valid": true, "ready": 50, "restored": 49, "old_accepted": 0}
+{"run": "A_1_100", "valid": true, "ready": 100, "restored": 99, "old_accepted": 0}
+{"run": "A_1_10", "valid": true, "ready": 10, "restored": 9, "old_accepted": 0}
+{"run": "A_2_100", "valid": true, "ready": 100, "restored": 99, "old_accepted": 0}
+{"run": "A_2_10", "valid": true, "ready": 10, "restored": 9, "old_accepted": 0}
+{"run": "A_2_50", "valid": true, "ready": 50, "restored": 49, "old_accepted": 0}
+{"run": "A_3_10", "valid": true, "ready": 10, "restored": 9, "old_accepted": 0}
+{"run": "A_3_50", "valid": true, "ready": 50, "restored": 49, "old_accepted": 0}
+{"run": "A_3_100", "valid": true, "ready": 100, "restored": 99, "old_accepted": 0}
+{"run": "C_1_6", "valid": true, "scheduled_events": 13, "demands": 1400}
+{"run": "B_1_1", "valid": true, "scheduled_events": 3, "demands": 1400}
+{"run": "B_1_0", "valid": true, "scheduled_events": 0, "demands": 1400}
+{"run": "B_1_6", "valid": true, "scheduled_events": 13, "demands": 1400}
+{"run": "B_2_0", "valid": true, "scheduled_events": 0, "demands": 1400}
+{"run": "B_2_1", "valid": true, "scheduled_events": 3, "demands": 1400}
+{"run": "B_2_6", "valid": true, "scheduled_events": 13, "demands": 1400}
+{"run": "C_2_6", "valid": true, "scheduled_events": 13, "demands": 1400}
+{"run": "B_3_0", "valid": true, "scheduled_events": 0, "demands": 1400}
+{"run": "B_3_6", "valid": true, "scheduled_events": 13, "demands": 1400}
+{"run": "C_3_6", "valid": true, "scheduled_events": 13, "demands": 1400}
+{"run": "B_3_1", "valid": true, "scheduled_events": 3, "demands": 1400}

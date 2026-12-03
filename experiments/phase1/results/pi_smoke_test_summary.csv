@@ -1,0 +1,6 @@
+operation,planned_warmups,planned_samples,actual_warmups,actual_samples,successes,failures,skipped,status,wall_mean_ms,wall_median_ms,wall_p95_nearest_rank_ms,wall_min_ms,wall_max_ms,cpu_mean_ms,cpu_max_ms,process_peak_rss_kib_cumulative_max
+rbvp_generation,5,10,5,10,10,0,0,success,522.6266949,522.7128680000001,523.003337,521.866238,523.003337,522.6021611,522.979961,36932
+rbvp_verification,5,10,5,10,10,0,0,success,512.0844274,512.2915515,512.522484,511.394088,512.522484,512.0640722,512.499905,36932
+rac_issuance,5,10,5,10,10,0,0,success,0.4666655,0.4587825,0.488347,0.450847,0.488347,0.4583425,0.480278,36932
+rac_request_generation,5,10,5,10,10,0,0,success,0.23242369999999998,0.2282205,0.265016,0.222923,0.265016,0.2267797,0.259093,36932
+rac_request_verification,5,10,5,10,10,0,0,success,0.892259,0.8583890000000001,1.054341,0.832824,1.054341,0.8855576,1.045389,36932

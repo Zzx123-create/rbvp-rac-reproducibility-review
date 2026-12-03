@@ -1,0 +1,389 @@
+{
+  "status": "observed",
+  "observed_at_utc": "2026-12-02T05:07:00.096833+00:00",
+  "host": "pi4",
+  "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+  "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+  "kernel": "6.6.51+rpt-rpi-v8",
+  "machine": "aarch64",
+  "pointer_bits": 64,
+  "libc": [
+    "glibc",
+    "2.36"
+  ],
+  "python": "3.11.2 (main, Aug 26 2024, 07:20:54) [GCC 12.2.0]",
+  "python_executable": "/home/lab/RBVP_RAC/.venv/bin/python",
+  "virtual_environment": "/home/lab/RBVP_RAC/.venv",
+  "python_base_prefix": "/usr",
+  "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+  "cpu_count": 4,
+  "lscpu": {
+    "exit_code": 0,
+    "stdout": "Architecture:                         aarch64\nCPU op-mode(s):                       32-bit, 64-bit\nByte Order:                           Little Endian\nCPU(s):                               4\nOn-line CPU(s) list:                  0-3\nVendor ID:                            ARM\nModel name:                           Cortex-A72\nModel:                                3\nThread(s) per core:                   1\nCore(s) per cluster:                  4\nSocket(s):                            -\nCluster(s):                           1\nStepping:                             r0p3\nCPU(s) scaling MHz:                   100%\nCPU max MHz:                          1800.0000\nCPU min MHz:                          600.0000\nBogoMIPS:                             108.00\nFlags:                                fp asimd evtstrm crc32 cpuid\nL1d cache:                            128 KiB (4 instances)\nL1i cache:                            192 KiB (4 instances)\nL2 cache:                             1 MiB (1 instance)\nVulnerability Gather data sampling:   Not affected\nVulnerability Itlb multihit:          Not affected\nVulnerability L1tf:                   Not affected\nVulnerability Mds:                    Not affected\nVulnerability Meltdown:               Not affected\nVulnerability Mmio stale data:        Not affected\nVulnerability Reg file data sampling: Not affected\nVulnerability Retbleed:               Not affected\nVulnerability Spec rstack overflow:   Not affected\nVulnerability Spec store bypass:      Vulnerable\nVulnerability Spectre v1:             Mitigation; __user pointer sanitization\nVulnerability Spectre v2:             Vulnerable\nVulnerability Srbds:                  Not affected\nVulnerability Tsx async abort:        Not affected",
+    "stderr": ""
+  },
+  "cpu_frequency_khz": {
+    "cpu0": {
+      "scaling_cur_freq": "1800000",
+      "scaling_min_freq": "600000",
+      "scaling_max_freq": "1800000",
+      "cpuinfo_max_freq": "1800000",
+      "scaling_governor": "ondemand"
+    },
+    "cpu1": {
+      "scaling_cur_freq": "1800000",
+      "scaling_min_freq": "600000",
+      "scaling_max_freq": "1800000",
+      "cpuinfo_max_freq": "1800000",
+      "scaling_governor": "ondemand"
+    },
+    "cpu2": {
+      "scaling_cur_freq": "1800000",
+      "scaling_min_freq": "600000",
+      "scaling_max_freq": "1800000",
+      "cpuinfo_max_freq": "1800000",
+      "scaling_governor": "ondemand"
+    },
+    "cpu3": {
+      "scaling_cur_freq": "1800000",
+      "scaling_min_freq": "600000",
+      "scaling_max_freq": "1800000",
+      "cpuinfo_max_freq": "1800000",
+      "scaling_governor": "ondemand"
+    }
+  },
+  "vcgencmd_temperature": {
+    "exit_code": 0,
+    "stdout": "temp=49.6'C",
+    "stderr": ""
+  },
+  "vcgencmd_arm_clock": {
+    "exit_code": 0,
+    "stdout": "frequency(48)=1800457088",
+    "stderr": ""
+  },
+  "thermal_milli_celsius": {
+    "thermal_zone0": {
+      "type": "cpu-thermal",
+      "value": "49660"
+    }
+  },
+  "throttling": {
+    "exit_code": 0,
+    "stdout": "throttled=0x0",
+    "stderr": ""
+  },
+  "throttling_flags": {
+    "under_voltage_now": false,
+    "arm_frequency_capped_now": false,
+    "throttled_now": false,
+    "soft_temperature_limit_now": false,
+    "under_voltage_occurred_since_boot": false,
+    "arm_frequency_cap_occurred_since_boot": false,
+    "throttling_occurred_since_boot": false,
+    "soft_temperature_limit_occurred_since_boot": false
+  },
+  "memory": {
+    "MemTotal": "3882992 kB",
+    "MemAvailable": "2698392 kB",
+    "SwapTotal": "204796 kB",
+    "SwapFree": "204796 kB"
+  },
+  "disk_bytes": {
+    "path": "/home/lab/RBVP_RAC/phase1_20261202_7zj3k2",
+    "total": 7079096320,
+    "used": 6573076480,
+    "free": 125599744
+  },
+  "packages": {
+    "anoncreds": "0.2.3",
+    "cryptography": "46.0.3",
+    "cffi": "2.1.1",
+    "pycparser": "3.12",
+    "numpy": null,
+    "pandas": null,
+    "scikit-learn": null,
+    "scipy": null,
+    "matplotlib": null,
+    "psutil": null,
+    "pytest": null,
+    "pip": "23.0.1"
+  },
+  "imports": {
+    "anoncreds": {
+      "ok": true
+    },
+    "cryptography": {
+      "ok": true
+    }
+  },
+  "pip_check": {
+    "exit_code": 0,
+    "stdout": "No broken requirements found.",
+    "stderr": ""
+  },
+  "deployment": {
+    "target": "lab@192.0.2.10",
+    "host_key_verified": "SHA256:REDACTED-SSH-HOST-FINGERPRINT",
+    "remote_directory": "/home/lab/RBVP_RAC/phase1_20261202_7zj3k2",
+    "archive_sha256": "3745360cfce9c096f84f8fccfe05edd83e31829f216ba4dc3fe3fef3baa0d515",
+    "step": "execution_finished",
+    "execution_exit_code": 0,
+    "reports_transfer_exit_code": 0,
+    "reports_transfer_error": "",
+    "results_transfer_exit_code": 0,
+    "results_transfer_error": ""
+  },
+  "venv_strategy": "existing_dedicated_venv_reused_without_install",
+  "before_setup": {
+    "status": "observed",
+    "observed_at_utc": "2026-12-02T05:06:58.163515+00:00",
+    "host": "pi4",
+    "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+    "kernel": "6.6.51+rpt-rpi-v8",
+    "machine": "aarch64",
+    "pointer_bits": 64,
+    "libc": [
+      "glibc",
+      "2.36"
+    ],
+    "python": "3.11.2 (main, Aug 26 2024, 07:20:54) [GCC 12.2.0]",
+    "python_executable": "/home/lab/RBVP_RAC/.venv/bin/python",
+    "virtual_environment": "/home/lab/RBVP_RAC/.venv",
+    "python_base_prefix": "/usr",
+    "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+    "cpu_count": 4,
+    "lscpu": {
+      "exit_code": 0,
+      "stdout": "Architecture:                         aarch64\nCPU op-mode(s):                       32-bit, 64-bit\nByte Order:                           Little Endian\nCPU(s):                               4\nOn-line CPU(s) list:                  0-3\nVendor ID:                            ARM\nModel name:                           Cortex-A72\nModel:                                3\nThread(s) per core:                   1\nCore(s) per cluster:                  4\nSocket(s):                            -\nCluster(s):                           1\nStepping:                             r0p3\nCPU(s) scaling MHz:                   100%\nCPU max MHz:                          1800.0000\nCPU min MHz:                          600.0000\nBogoMIPS:                             108.00\nFlags:                                fp asimd evtstrm crc32 cpuid\nL1d cache:                            128 KiB (4 instances)\nL1i cache:                            192 KiB (4 instances)\nL2 cache:                             1 MiB (1 instance)\nVulnerability Gather data sampling:   Not affected\nVulnerability Itlb multihit:          Not affected\nVulnerability L1tf:                   Not affected\nVulnerability Mds:                    Not affected\nVulnerability Meltdown:               Not affected\nVulnerability Mmio stale data:        Not affected\nVulnerability Reg file data sampling: Not affected\nVulnerability Retbleed:               Not affected\nVulnerability Spec rstack overflow:   Not affected\nVulnerability Spec store bypass:      Vulnerable\nVulnerability Spectre v1:             Mitigation; __user pointer sanitization\nVulnerability Spectre v2:             Vulnerable\nVulnerability Srbds:                  Not affected\nVulnerability Tsx async abort:        Not affected",
+      "stderr": ""
+    },
+    "cpu_frequency_khz": {
+      "cpu0": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu1": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu2": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu3": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      }
+    },
+    "vcgencmd_temperature": {
+      "exit_code": 0,
+      "stdout": "temp=49.1'C",
+      "stderr": ""
+    },
+    "vcgencmd_arm_clock": {
+      "exit_code": 0,
+      "stdout": "frequency(48)=1800457088",
+      "stderr": ""
+    },
+    "thermal_milli_celsius": {
+      "thermal_zone0": {
+        "type": "cpu-thermal",
+        "value": "49173"
+      }
+    },
+    "throttling": {
+      "exit_code": 0,
+      "stdout": "throttled=0x0",
+      "stderr": ""
+    },
+    "throttling_flags": {
+      "under_voltage_now": false,
+      "arm_frequency_capped_now": false,
+      "throttled_now": false,
+      "soft_temperature_limit_now": false,
+      "under_voltage_occurred_since_boot": false,
+      "arm_frequency_cap_occurred_since_boot": false,
+      "throttling_occurred_since_boot": false,
+      "soft_temperature_limit_occurred_since_boot": false
+    },
+    "memory": {
+      "MemTotal": "3882992 kB",
+      "MemAvailable": "2696760 kB",
+      "SwapTotal": "204796 kB",
+      "SwapFree": "204796 kB"
+    },
+    "disk_bytes": {
+      "path": "/home/lab/RBVP_RAC/phase1_20261202_7zj3k2",
+      "total": 7079096320,
+      "used": 6573064192,
+      "free": 125612032
+    },
+    "packages": {
+      "anoncreds": "0.2.3",
+      "cryptography": "46.0.3",
+      "cffi": "2.1.1",
+      "pycparser": "3.12",
+      "numpy": null,
+      "pandas": null,
+      "scikit-learn": null,
+      "scipy": null,
+      "matplotlib": null,
+      "psutil": null,
+      "pytest": null,
+      "pip": "23.0.1"
+    },
+    "imports": {
+      "anoncreds": {
+        "ok": true
+      },
+      "cryptography": {
+        "ok": true
+      }
+    },
+    "pip_check": {
+      "exit_code": 0,
+      "stdout": "No broken requirements found.",
+      "stderr": ""
+    }
+  },
+  "after_smoke": {
+    "status": "observed",
+    "observed_at_utc": "2026-12-02T05:08:39.042819+00:00",
+    "host": "pi4",
+    "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+    "kernel": "6.6.51+rpt-rpi-v8",
+    "machine": "aarch64",
+    "pointer_bits": 64,
+    "libc": [
+      "glibc",
+      "2.36"
+    ],
+    "python": "3.11.2 (main, Aug 26 2024, 07:20:54) [GCC 12.2.0]",
+    "python_executable": "/home/lab/RBVP_RAC/.venv/bin/python",
+    "virtual_environment": "/home/lab/RBVP_RAC/.venv",
+    "python_base_prefix": "/usr",
+    "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+    "cpu_count": 4,
+    "lscpu": {
+      "exit_code": 0,
+      "stdout": "Architecture:                         aarch64\nCPU op-mode(s):                       32-bit, 64-bit\nByte Order:                           Little Endian\nCPU(s):                               4\nOn-line CPU(s) list:                  0-3\nVendor ID:                            ARM\nModel name:                           Cortex-A72\nModel:                                3\nThread(s) per core:                   1\nCore(s) per cluster:                  4\nSocket(s):                            -\nCluster(s):                           1\nStepping:                             r0p3\nCPU(s) scaling MHz:                   100%\nCPU max MHz:                          1800.0000\nCPU min MHz:                          600.0000\nBogoMIPS:                             108.00\nFlags:                                fp asimd evtstrm crc32 cpuid\nL1d cache:                            128 KiB (4 instances)\nL1i cache:                            192 KiB (4 instances)\nL2 cache:                             1 MiB (1 instance)\nVulnerability Gather data sampling:   Not affected\nVulnerability Itlb multihit:          Not affected\nVulnerability L1tf:                   Not affected\nVulnerability Mds:                    Not affected\nVulnerability Meltdown:               Not affected\nVulnerability Mmio stale data:        Not affected\nVulnerability Reg file data sampling: Not affected\nVulnerability Retbleed:               Not affected\nVulnerability Spec rstack overflow:   Not affected\nVulnerability Spec store bypass:      Vulnerable\nVulnerability Spectre v1:             Mitigation; __user pointer sanitization\nVulnerability Spectre v2:             Vulnerable\nVulnerability Srbds:                  Not affected\nVulnerability Tsx async abort:        Not affected",
+      "stderr": ""
+    },
+    "cpu_frequency_khz": {
+      "cpu0": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu1": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu2": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu3": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      }
+    },
+    "vcgencmd_temperature": {
+      "exit_code": 0,
+      "stdout": "temp=55.5'C",
+      "stderr": ""
+    },
+    "vcgencmd_arm_clock": {
+      "exit_code": 0,
+      "stdout": "frequency(48)=1800457088",
+      "stderr": ""
+    },
+    "thermal_milli_celsius": {
+      "thermal_zone0": {
+        "type": "cpu-thermal",
+        "value": "55504"
+      }
+    },
+    "throttling": {
+      "exit_code": 0,
+      "stdout": "throttled=0x0",
+      "stderr": ""
+    },
+    "throttling_flags": {
+      "under_voltage_now": false,
+      "arm_frequency_capped_now": false,
+      "throttled_now": false,
+      "soft_temperature_limit_now": false,
+      "under_voltage_occurred_since_boot": false,
+      "arm_frequency_cap_occurred_since_boot": false,
+      "throttling_occurred_since_boot": false,
+      "soft_temperature_limit_occurred_since_boot": false
+    },
+    "memory": {
+      "MemTotal": "3882992 kB",
+      "MemAvailable": "2691324 kB",
+      "SwapTotal": "204796 kB",
+      "SwapFree": "204796 kB"
+    },
+    "disk_bytes": {
+      "path": "/home/lab/RBVP_RAC/phase1_20261202_7zj3k2",
+      "total": 7079096320,
+      "used": 6573101056,
+      "free": 125575168
+    },
+    "packages": {
+      "anoncreds": "0.2.3",
+      "cryptography": "46.0.3",
+      "cffi": "2.1.1",
+      "pycparser": "3.12",
+      "numpy": null,
+      "pandas": null,
+      "scikit-learn": null,
+      "scipy": null,
+      "matplotlib": null,
+      "psutil": null,
+      "pytest": null,
+      "pip": "23.0.1"
+    },
+    "imports": {
+      "anoncreds": {
+        "ok": true
+      },
+      "cryptography": {
+        "ok": true
+      }
+    },
+    "pip_check": {
+      "exit_code": 0,
+      "stdout": "No broken requirements found.",
+      "stderr": ""
+    }
+  },
+  "protocol_process_peak_rss_kib": 36932
+}

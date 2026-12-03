@@ -1,0 +1,39 @@
+{
+  "seed": 20260712,
+  "suites": ["components", "sessions", "ablations", "risk", "attacks"],
+  "attributes_per_vc": [8, 16, 32, 64],
+  "access_counts": [1, 5, 10, 20],
+  "warmup": 3,
+  "repetitions": 10,
+  "baseline_schemes": [
+    "full_rbvp_each_access",
+    "bearer_fixed",
+    "pop_fixed",
+    "adaptive_pop_dual"
+  ],
+  "ablation_schemes": [
+    "adaptive_pop_dual",
+    "abl_no_context_binding",
+    "abl_no_pop",
+    "abl_fixed_ttl",
+    "abl_no_vc_rac_link",
+    "abl_no_state_sequence"
+  ],
+  "ablation_access_counts": [1, 10],
+  "ablation_warmup": 2,
+  "ablation_repetitions": 10,
+  "revocation_capacity": 100,
+  "hard_revocation_warmup": 0,
+  "hard_revocation_repetitions": 1,
+  "hard_revocation_vc_types": ["ID", "Cap", "Sta"],
+  "soft_revocation_warmup": 2,
+  "soft_revocation_repetitions": 10,
+  "attack_repetitions": 3,
+  "risk_scenarios": ["normal", "brute_force", "attack_recovery"],
+  "risk_windows": 60,
+  "risk_repetitions": 10,
+  "exposure_initial_scores_bp": [1000, 4000],
+  "exposure_event_score_bp": 7000,
+  "exposure_event_elapsed_fraction": 0.25,
+  "output_dir": "results_core"
+}

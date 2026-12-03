@@ -1,0 +1,268 @@
+{
+  "start": {
+    "status": "observed",
+    "observed_at_utc": "2026-12-02T05:29:41.231034+00:00",
+    "host": "pi4",
+    "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+    "kernel": "6.6.51+rpt-rpi-v8",
+    "machine": "aarch64",
+    "pointer_bits": 64,
+    "libc": [
+      "glibc",
+      "2.36"
+    ],
+    "python": "3.11.2 (main, Aug 26 2024, 07:20:54) [GCC 12.2.0]",
+    "python_executable": "/home/lab/RBVP_RAC/.venv/bin/python",
+    "virtual_environment": "/home/lab/RBVP_RAC/.venv",
+    "python_base_prefix": "/usr",
+    "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+    "cpu_count": 4,
+    "lscpu": {
+      "exit_code": 0,
+      "stdout": "Architecture:                         aarch64\nCPU op-mode(s):                       32-bit, 64-bit\nByte Order:                           Little Endian\nCPU(s):                               4\nOn-line CPU(s) list:                  0-3\nVendor ID:                            ARM\nModel name:                           Cortex-A72\nModel:                                3\nThread(s) per core:                   1\nCore(s) per cluster:                  4\nSocket(s):                            -\nCluster(s):                           1\nStepping:                             r0p3\nCPU(s) scaling MHz:                   100%\nCPU max MHz:                          1800.0000\nCPU min MHz:                          600.0000\nBogoMIPS:                             108.00\nFlags:                                fp asimd evtstrm crc32 cpuid\nL1d cache:                            128 KiB (4 instances)\nL1i cache:                            192 KiB (4 instances)\nL2 cache:                             1 MiB (1 instance)\nVulnerability Gather data sampling:   Not affected\nVulnerability Itlb multihit:          Not affected\nVulnerability L1tf:                   Not affected\nVulnerability Mds:                    Not affected\nVulnerability Meltdown:               Not affected\nVulnerability Mmio stale data:        Not affected\nVulnerability Reg file data sampling: Not affected\nVulnerability Retbleed:               Not affected\nVulnerability Spec rstack overflow:   Not affected\nVulnerability Spec store bypass:      Vulnerable\nVulnerability Spectre v1:             Mitigation; __user pointer sanitization\nVulnerability Spectre v2:             Vulnerable\nVulnerability Srbds:                  Not affected\nVulnerability Tsx async abort:        Not affected",
+      "stderr": ""
+    },
+    "cpu_frequency_khz": {
+      "cpu0": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu1": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu2": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu3": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      }
+    },
+    "vcgencmd_temperature": {
+      "exit_code": 0,
+      "stdout": "temp=50.1'C",
+      "stderr": ""
+    },
+    "vcgencmd_arm_clock": {
+      "exit_code": 0,
+      "stdout": "frequency(48)=1800457088",
+      "stderr": ""
+    },
+    "thermal_milli_celsius": {
+      "thermal_zone0": {
+        "type": "cpu-thermal",
+        "value": "50147"
+      }
+    },
+    "throttling": {
+      "exit_code": 0,
+      "stdout": "throttled=0x0",
+      "stderr": ""
+    },
+    "throttling_flags": {
+      "under_voltage_now": false,
+      "arm_frequency_capped_now": false,
+      "throttled_now": false,
+      "soft_temperature_limit_now": false,
+      "under_voltage_occurred_since_boot": false,
+      "arm_frequency_cap_occurred_since_boot": false,
+      "throttling_occurred_since_boot": false,
+      "soft_temperature_limit_occurred_since_boot": false
+    },
+    "memory": {
+      "MemTotal": "3882992 kB",
+      "MemAvailable": "2660504 kB",
+      "SwapTotal": "204796 kB",
+      "SwapFree": "204796 kB"
+    },
+    "disk_bytes": {
+      "path": "/home/lab/RBVP_RAC/phase2_20261202_RCtmnn",
+      "total": 7079096320,
+      "used": 6515691520,
+      "free": 182984704
+    },
+    "packages": {
+      "anoncreds": "0.2.3",
+      "cryptography": "46.0.3",
+      "cffi": "2.1.1",
+      "pycparser": "3.12",
+      "numpy": null,
+      "pandas": null,
+      "scikit-learn": null,
+      "scipy": null,
+      "matplotlib": null,
+      "psutil": null,
+      "pytest": null,
+      "pip": "23.0.1"
+    },
+    "imports": {
+      "anoncreds": {
+        "ok": true
+      },
+      "cryptography": {
+        "ok": true
+      }
+    },
+    "pip_check": {
+      "exit_code": 0,
+      "stdout": "No broken requirements found.",
+      "stderr": ""
+    },
+    "process_inventory": {
+      "exit_code": 0,
+      "stdout": "PID    PPID COMMAND         %CPU %MEM   RSS\n  11376       1 python          22.5  0.6 23896\n   9402    9130 MainThread      20.0 12.5 486536\n   9359    9341 code-8a14f0cc1b  8.0  0.5 22344\n   9340    9333 sshd             6.4  0.1  7176\n  11324    9402 MainThread       5.2  1.8 72028\n   9130    9126 MainThread       0.8  4.7 184224\n   9173    9130 MainThread       0.3  4.3 169140\n   9193    9130 MainThread       0.2  2.0 79464\n   9413    9130 MainThread       0.1  1.7 68796\n   9434    9173 copilot-runtime  0.1  2.5 98012\n    985     937 wf-panel-pi      0.0  1.6 62928\n    428       2 kworker/u13:2-b  0.0  0.0     0\n    656       1 NetworkManager   0.0  0.4 18996\n  11309       2 kworker/0:2-cgr  0.0  0.0     0\n    657       1 wpa_supplicant   0.0  0.2 10624\n  11150       2 kworker/0:1-mm_  0.0  0.0     0\n   9572       2 kworker/1:1-eve  0.0  0.0     0\n    527       1 dbus-daemon      0.0  0.1  4608\n  11186       2 kworker/3:0-eve  0.0  0.0     0\n   9646       2 kworker/2:0-eve  0.0  0.0     0\n  11291       2 kworker/3:2-eve  0.0  0.0     0\n  11212       2 kworker/0:0-eve  0.0  0.0     0\n  11151       2 kworker/3:1-cgr  0.0  0.0     0\n  11173       2 kworker/2:3-mm_  0.0  0.0     0\n   9536    9193 bash             0.0  0.1  4864\n   9333     730 sshd             0.0  0.2  9984\n   1070     762 gvfs-afc-volume  0.0  0.1  7424\n     47       2 kcompactd0       0.0  0.0     0\n   9036       2 kworker/2:2-eve  0.0  0.0     0\n     17       2 rcu_preempt      0.0  0.0     0\n    524       1 avahi-daemon     0.0  0.0  2816\n    789     749 labwc            0.0  2.4 93548\n    490       2 brcmf_wdog/mmc1  0.0  0.0     0\n      1       0 systemd          0.0  0.2 11560\n  10982       2 kworker/u12:2-e  0.0  0.0     0\n  10915       2 kworker/u9:0-ev  0.0  0.0     0\n    522       1 accounts-daemon  0.0  0.1  7524\n    495       1 systemd-timesyn  0.0  0.1  6912\n    807       1 rtkit-daemon     0.0  0.0  2688\n    551       1 thd              0.0  0.0  2304\n   6341       2 kworker/u11:0-e  0.0  0.0     0\n    986     936 pcmanfm          0.0  1.9 77476\n   8819       2 kworker/u12:1-e  0.0  0.0     0\n    263       1 systemd-journal  0.0  0.3 13444\n   8643       2 kworker/u10:0-w  0.0  0.0     0\n    207       2 jbd2/mmcblk0p2-  0.0  0.0     0\n    861     789 ssh-agent        0.0  0.0  1828\n   1846       2 kworker/0:2H-mm  0.0  0.0     0\n    299       1 systemd-udevd    0.0  0.1  6892\n   6555       2 kworker/u12:0-e  0.0  0.0     0\n    549       1 systemd-logind   0.0  0.1  7296\n   9341    9340 sh               0.0  0.0  1408\n   7525       2 kworker/u11:1-e  0.0  0.0     0\n     11       2 kworker/u8:0-ex  0.0  0.0     0\n    526       1 cron             0.0  0.0  2432\n    159       2 v3d_render       0.0  0.0     0\n    552       1 udisksd          0.0  0.3 12208\n    787     762 wireplumber      0.0  0.9 38596\n    536       1 polkitd          0.0  0.2  8768\n   8480       1 cups-browsed     0.0  0.3 12800\n     16       2 ksoftirqd/0      0.0  0.0     0\n    158       2 v3d_bin          0.0  0.0     0\n     44       2 khungtaskd       0.0  0.0     0\n    943       1 applet.py        0.0  0.8 32216\n    737       1 colord           0.0  0.3 12212\n      2       0 kthreadd         0.0  0.0     0\n    762       1 systemd          0.0  0.2 10240\n    111       2 kworker/1:1H-kb  0.0  0.0     0\n   8476       1 cupsd            0.0  0.2  8576\n    978       1 polkit-mate-aut  0.0  0.5 19840\n    718       1 python3          0.0  0.5 19780\n     66       2 hwrng            0.0  0.0     0\n    132       2 kworker/2:1H-kb  0.0  0.0     0\n     56       2 kworker/3:1H-kb  0.0  0.0     0\n    690       1 ModemManager     0.0  0.2 11324\n   1052     762 xdg-WINDOWS-LAB-HOST  0.0  0.5 21864\n    525       1 bluetoothd       0.0  0.1  5632\n   1053     762 gvfs-udisks2-vo  0.0  0.3 12032\n    976     947 gtk-nop          0.0  0.5 19456\n    802     762 dbus-daemon      0.0  0.0  3840\n   1034     762 xdg-WINDOWS-LAB-HOST  0.0  0.3 13184\n     22       2 ksoftirqd/1      0.0  0.0     0\n     27       2 ksoftirqd/2      0.0  0.0     0\n     32       2 ksoftirqd/3      0.0  0.0     0\n   1097    1011 gvfsd-trash      0.0  0.2  8064\n    785     762 pipewire         0.0  0.3 13568\n    722       1 lightdm          0.0  0.1  6564\n   1349    1316 bash             0.0  0.1  4736\n   1073     762 xdg-WINDOWS-LAB-HOST  0.0  1.5 58368\n    730       1 sshd             0.0  0.2  8704\n   1043     762 xdg-document-po  0.0  0.1  6656\n    788     762 pipewire-pulse   0.0  0.2  8192\n   1316       1 login            0.0  0.0  3072\n   1011     762 gvfsd            0.0  0.1  7296\n    786     762 pipewire         0.0  0.1  5248\n    749     722 lightdm          0.0  0.1  7040\n   1090     762 gnome-keyring-d  0.0  0.2  9216\n     78       2 kworker/u13:0-h  0.0  0.0     0\n   1108       1 menu-cached      0.0  0.1  5648\n   1083     762 gvfs-mtp-volume  0.0  0.1  5888\n   1078     762 gvfs-gphoto2-vo  0.0  0.1  6272\n    917     762 xdg-permission-  0.0  0.1  6272\n      3       2 pool_workqueue_  0.0  0.0     0\n      4       2 kworker/R-rcu_g  0.0  0.0     0\n      5       2 kworker/R-rcu_p  0.0  0.0     0\n      6       2 kworker/R-slub_  0.0  0.0     0\n      7       2 kworker/R-netns  0.0  0.0     0\n     12       2 kworker/R-mm_pe  0.0  0.0     0\n     13       2 rcu_tasks_kthre  0.0  0.0     0\n     14       2 rcu_tasks_rude_  0.0  0.0     0\n     15       2 rcu_tasks_trace  0.0  0.0     0\n     18       2 migration/0      0.0  0.0     0\n     19       2 cpuhp/0          0.0  0.0     0\n     20       2 cpuhp/1          0.0  0.0     0\n     21       2 migration/1      0.0  0.0     0\n     25       2 cpuhp/2          0.0  0.0     0\n     26       2 migration/2      0.0  0.0     0\n     30       2 cpuhp/3          0.0  0.0     0\n     31       2 migration/3      0.0  0.0     0\n     39       2 kdevtmpfs        0.0  0.0     0\n     40       2 kworker/R-inet_  0.0  0.0     0\n     42       2 kauditd          0.0  0.0     0\n     45       2 oom_reaper       0.0  0.0     0\n     46       2 kworker/R-write  0.0  0.0     0\n     48       2 kworker/R-kinte  0.0  0.0     0\n     49       2 kworker/R-kbloc  0.0  0.0     0\n     50       2 kworker/R-blkcg  0.0  0.0     0\n     52       2 watchdogd        0.0  0.0     0\n     57       2 kworker/R-rpcio  0.0  0.0     0\n     58       2 kworker/R-xprti  0.0  0.0     0\n     61       2 kswapd0          0.0  0.0     0\n     62       2 kworker/R-nfsio  0.0  0.0     0\n     63       2 kworker/R-kthro  0.0  0.0     0\n     65       2 irq/27-aerdrv    0.0  0.0     0\n     67       2 kworker/R-iscsi  0.0  0.0     0\n     68       2 kworker/R-nvme-  0.0  0.0     0\n     69       2 kworker/R-nvme-  0.0  0.0     0\n     70       2 kworker/R-nvme-  0.0  0.0     0\n     72       2 kworker/R-DWC N  0.0  0.0     0\n     73       2 kworker/R-uas    0.0  0.0     0\n     74       2 vchiq-slot/0     0.0  0.0     0\n     75       2 vchiq-recy/0     0.0  0.0     0\n     76       2 vchiq-sync/0     0.0  0.0     0\n     79       2 kworker/u14:0    0.0  0.0     0\n     80       2 kworker/u15:0    0.0  0.0     0\n     81       2 kworker/u16:0    0.0  0.0     0\n     82       2 kworker/u17:0    0.0  0.0     0\n     84       2 kworker/R-sdhci  0.0  0.0     0\n     85       2 irq/37-mmc0      0.0  0.0     0\n     94       2 kworker/R-mmc_c  0.0  0.0     0\n    160       2 v3d_tfu          0.0  0.0     0\n    163       2 v3d_csd          0.0  0.0     0\n    164       2 v3d_cache_clean  0.0  0.0     0\n    166       2 irq/40-vc4 hdmi  0.0  0.0     0\n    167       2 irq/41-vc4 hdmi  0.0  0.0     0\n    168       2 cec-vc4-hdmi-0   0.0  0.0     0\n    169       2 irq/42-vc4 hdmi  0.0  0.0     0\n    170       2 irq/43-vc4 hdmi  0.0  0.0     0\n    171       2 irq/44-vc4 hdmi  0.0  0.0     0\n    172       2 irq/45-vc4 hdmi  0.0  0.0     0\n    173       2 cec-vc4-hdmi-1   0.0  0.0     0\n    174       2 irq/46-vc4 hdmi  0.0  0.0     0\n    175       2 irq/47-vc4 hdmi  0.0  0.0     0\n    178       2 card1-crtc0      0.0  0.0     0\n    179       2 card1-crtc1      0.0  0.0     0\n    180       2 card1-crtc2      0.0  0.0     0\n    181       2 card1-crtc3      0.0  0.0     0\n    182       2 card1-crtc4      0.0  0.0     0\n    183       2 card1-crtc5      0.0  0.0     0\n    208       2 kworker/R-ext4-  0.0  0.0     0\n    226       2 kworker/R-mld    0.0  0.0     0\n    227       2 kworker/R-ipv6_  0.0  0.0     0\n    293       2 kworker/u8:1     0.0  0.0     0\n    358       2 vchiq-keep/0     0.0  0.0     0\n    359       2 SMIO             0.0  0.0     0\n    405       2 kworker/R-mmal-  0.0  0.0     0\n    406       2 irq/53-feb10000  0.0  0.0     0\n    408       2 kworker/R-mmal-  0.0  0.0     0\n    409       2 kworker/R-mmal-  0.0  0.0     0\n    410       2 kworker/R-mmal-  0.0  0.0     0\n    415       2 kworker/R-mmal-  0.0  0.0     0\n    416       2 kworker/R-mmal-  0.0  0.0     0\n    417       2 kworker/R-mmal-  0.0  0.0     0\n    445       2 kworker/R-cfg80  0.0  0.0     0\n    488       2 kworker/R-brcmf  0.0  0.0     0\n    548     524 avahi-daemon     0.0  0.0  1300\n    763     762 (sd-pam)         0.0  0.1  4996\n    916       2 krfcommd         0.0  0.0     0\n    936       1 lwrespawn        0.0  0.0  1280\n    937       1 lwrespawn        0.0  0.0  1280\n    938       1 kanshi           0.0  0.0  1408\n    947       1 systemd-inhibit  0.0  0.1  5888\n   1020     762 gvfsd-fuse       0.0  0.1  6144\n   1048    1043 fusermount3      0.0  0.0  1408\n   1065     762 gvfs-goa-volume  0.0  0.1  5632\n   1085     762 gnome-keyring-d  0.0  0.2  7808\n   9126       1 sh               0.0  0.0  1280\n  10319       2 kworker/u10:1-w  0.0  0.0     0\n  10636       2 kworker/2:0H     0.0  0.0     0\n  10916       2 kworker/0:0H-kb  0.0  0.0     0\n  10918       2 kworker/1:2H     0.0  0.0     0\n  10944       2 kworker/u10:2    0.0  0.0     0\n  11016       2 kworker/1:0-mm_  0.0  0.0     0\n  11117       2 kworker/3:2H-kb  0.0  0.0     0\n  11144       2 kworker/u9:1     0.0  0.0     0\n  11311       2 kworker/1:2      0.0  0.0     0\n  11316       2 kworker/2:1-mm_  0.0  0.0     0\n  11318    9341 sleep            0.0  0.0  1408\n  11382   11376 ps               0.0  0.1  4224",
+      "stderr": ""
+    },
+    "instantaneous_load": [
+      0.49853515625,
+      0.453125,
+      0.51953125
+    ],
+    "minimum_free_disk_bytes": 67108864
+  },
+  "end": {
+    "status": "observed",
+    "observed_at_utc": "2026-12-02T11:18:56.875678+00:00",
+    "host": "pi4",
+    "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+    "kernel": "6.6.51+rpt-rpi-v8",
+    "machine": "aarch64",
+    "pointer_bits": 64,
+    "libc": [
+      "glibc",
+      "2.36"
+    ],
+    "python": "3.11.2 (main, Aug 26 2024, 07:20:54) [GCC 12.2.0]",
+    "python_executable": "/home/lab/RBVP_RAC/.venv/bin/python",
+    "virtual_environment": "/home/lab/RBVP_RAC/.venv",
+    "python_base_prefix": "/usr",
+    "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+    "cpu_count": 4,
+    "lscpu": {
+      "exit_code": 0,
+      "stdout": "Architecture:                         aarch64\nCPU op-mode(s):                       32-bit, 64-bit\nByte Order:                           Little Endian\nCPU(s):                               4\nOn-line CPU(s) list:                  0-3\nVendor ID:                            ARM\nModel name:                           Cortex-A72\nModel:                                3\nThread(s) per core:                   1\nCore(s) per cluster:                  4\nSocket(s):                            -\nCluster(s):                           1\nStepping:                             r0p3\nCPU(s) scaling MHz:                   100%\nCPU max MHz:                          1800.0000\nCPU min MHz:                          600.0000\nBogoMIPS:                             108.00\nFlags:                                fp asimd evtstrm crc32 cpuid\nL1d cache:                            128 KiB (4 instances)\nL1i cache:                            192 KiB (4 instances)\nL2 cache:                             1 MiB (1 instance)\nVulnerability Gather data sampling:   Not affected\nVulnerability Itlb multihit:          Not affected\nVulnerability L1tf:                   Not affected\nVulnerability Mds:                    Not affected\nVulnerability Meltdown:               Not affected\nVulnerability Mmio stale data:        Not affected\nVulnerability Reg file data sampling: Not affected\nVulnerability Retbleed:               Not affected\nVulnerability Spec rstack overflow:   Not affected\nVulnerability Spec store bypass:      Vulnerable\nVulnerability Spectre v1:             Mitigation; __user pointer sanitization\nVulnerability Spectre v2:             Vulnerable\nVulnerability Srbds:                  Not affected\nVulnerability Tsx async abort:        Not affected",
+      "stderr": ""
+    },
+    "cpu_frequency_khz": {
+      "cpu0": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu1": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu2": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      },
+      "cpu3": {
+        "scaling_cur_freq": "1800000",
+        "scaling_min_freq": "600000",
+        "scaling_max_freq": "1800000",
+        "cpuinfo_max_freq": "1800000",
+        "scaling_governor": "ondemand"
+      }
+    },
+    "vcgencmd_temperature": {
+      "exit_code": 0,
+      "stdout": "temp=57.9'C",
+      "stderr": ""
+    },
+    "vcgencmd_arm_clock": {
+      "exit_code": 0,
+      "stdout": "frequency(48)=1800457088",
+      "stderr": ""
+    },
+    "thermal_milli_celsius": {
+      "thermal_zone0": {
+        "type": "cpu-thermal",
+        "value": "57939"
+      }
+    },
+    "throttling": {
+      "exit_code": 0,
+      "stdout": "throttled=0x0",
+      "stderr": ""
+    },
+    "throttling_flags": {
+      "under_voltage_now": false,
+      "arm_frequency_capped_now": false,
+      "throttled_now": false,
+      "soft_temperature_limit_now": false,
+      "under_voltage_occurred_since_boot": false,
+      "arm_frequency_cap_occurred_since_boot": false,
+      "throttling_occurred_since_boot": false,
+      "soft_temperature_limit_occurred_since_boot": false
+    },
+    "memory": {
+      "MemTotal": "3882992 kB",
+      "MemAvailable": "1236536 kB",
+      "SwapTotal": "204796 kB",
+      "SwapFree": "204796 kB"
+    },
+    "disk_bytes": {
+      "path": "/home/lab/RBVP_RAC/phase2_20261202_RCtmnn",
+      "total": 7079096320,
+      "used": 6518251520,
+      "free": 180424704
+    },
+    "packages": {
+      "anoncreds": "0.2.3",
+      "cryptography": "46.0.3",
+      "cffi": "2.1.1",
+      "pycparser": "3.12",
+      "numpy": null,
+      "pandas": null,
+      "scikit-learn": null,
+      "scipy": null,
+      "matplotlib": null,
+      "psutil": null,
+      "pytest": null,
+      "pip": "23.0.1"
+    },
+    "imports": {
+      "anoncreds": {
+        "ok": true
+      },
+      "cryptography": {
+        "ok": true
+      }
+    },
+    "pip_check": {
+      "exit_code": 0,
+      "stdout": "No broken requirements found.",
+      "stderr": ""
+    },
+    "instantaneous_load": [
+      1.10888671875,
+      1.10595703125,
+      1.2744140625
+    ]
+  }
+}

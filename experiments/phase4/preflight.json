@@ -1,0 +1,26 @@
+{
+  "pi_disk_free_before_bytes": 156753920,
+  "remote_p3": "/home/lab/RBVP_RAC/phase3_20261202_TTiZUc",
+  "pi_preflight": "156753920\ndrwx------ 7 along along  4096 Dec  2 19:43 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc\n-rw------- 1 along along 21953 Dec  2 19:41 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc/holder.json\ndrwx------ 2 along along  4096 Dec  2 19:42 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc/tls\n6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2  /home/lab/RBVP_RAC/phase1_20261202_7zj3k2/ORIGINAL.sha256\naarch64\nPython 3.11.2\n",
+  "gateway": "192.0.2.20:19443",
+  "registry": "127.0.0.1:19444",
+  "source_manifest_sha256": "6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2",
+  "windows": {
+    "node": "lab",
+    "os": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "board_model": "",
+    "python": "3.12.14",
+    "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+    "cpus": 16,
+    "memory_bytes": 29734412288,
+    "process_cpu_s": 0.328125,
+    "process_rss_bytes": 34795520,
+    "packages": {
+      "anoncreds": "0.2.3",
+      "cryptography": "46.0.3",
+      "psutil": "7.1.3",
+      "scikit-learn": "1.7.2"
+    }
+  }
+}

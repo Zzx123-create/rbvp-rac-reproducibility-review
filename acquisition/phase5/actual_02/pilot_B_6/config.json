@@ -1,0 +1,9 @@
+{
+  "run_id": "pilot_B_6",
+  "suite": "frequency",
+  "n": 10,
+  "hz": 6,
+  "duration": 36,
+  "backoff_ms": 0,
+  "seed": 29
+}

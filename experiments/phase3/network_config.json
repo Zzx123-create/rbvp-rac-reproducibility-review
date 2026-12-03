@@ -1,0 +1,38 @@
+{
+  "gateway": "192.0.2.20:19443",
+  "expected_client_ipv4": "192.0.2.10",
+  "original_manifest_sha256": "6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2",
+  "seed": 20260712,
+  "require_pi": true,
+  "schemes": [
+    "full_rbvp_each_access",
+    "adaptive_pop_dual"
+  ],
+  "access_counts": [
+    1,
+    5,
+    10,
+    20,
+    50
+  ],
+  "modes": [
+    "cold",
+    "warm"
+  ],
+  "campaigns": 5,
+  "warmups_per_group": 5,
+  "samples_per_group": 30,
+  "run_mode": "formal",
+  "tls_verification": "mandatory CA, hostname/IP and client certificate",
+  "cold": "fresh TCP and full mTLS at first challenge; persistent within session",
+  "warm": "fresh connection and verified ping before timing; persistent within session",
+  "payload_accounting": "request and response JSON body octets; no HTTP/TLS/TCP/IP overhead",
+  "test_resource": {
+    "resource_id": "sensor/temperature",
+    "value_c": 22
+  },
+  "trace_detector": "not run; original low-risk baseline context",
+  "registry_topology": "Windows RM and Windows gateway in separate processes; mTLS on Windows loopback",
+  "disk_min_mib": 96.0,
+  "network_bytes_measured": false
+}

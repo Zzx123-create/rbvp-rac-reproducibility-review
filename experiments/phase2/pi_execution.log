@@ -1,0 +1,256 @@
+2026-12-02T05:29:43.187628+00:00 regression campaign=0 attrs=8 start
+2026-12-02T05:30:49.745513+00:00 E1 campaign=1 attrs=8 start
+2026-12-02T05:31:56.567726+00:00 E1 campaign=1 attrs=8 warmup=5 completed
+2026-12-02T05:32:27.752406+00:00 E1 campaign=1 attrs=8 sample=30 completed
+2026-12-02T05:32:28.385803+00:00 E1 campaign=2 attrs=8 start
+2026-12-02T05:33:20.481222+00:00 E1 campaign=2 attrs=8 warmup=5 completed
+2026-12-02T05:33:51.687946+00:00 E1 campaign=2 attrs=8 sample=30 completed
+2026-12-02T05:33:52.321384+00:00 E1 campaign=3 attrs=8 start
+2026-12-02T05:34:38.129317+00:00 E1 campaign=3 attrs=8 warmup=5 completed
+2026-12-02T05:35:09.647958+00:00 E1 campaign=3 attrs=8 sample=30 completed
+2026-12-02T05:35:10.416009+00:00 E1 campaign=4 attrs=8 start
+2026-12-02T05:36:57.857713+00:00 E1 campaign=4 attrs=8 warmup=5 completed
+2026-12-02T05:37:29.077731+00:00 E1 campaign=4 attrs=8 sample=30 completed
+2026-12-02T05:37:29.700471+00:00 E1 campaign=5 attrs=8 start
+2026-12-02T05:38:30.358448+00:00 E1 campaign=5 attrs=8 warmup=5 completed
+2026-12-02T05:39:01.540892+00:00 E1 campaign=5 attrs=8 sample=30 completed
+2026-12-02T05:39:02.158931+00:00 E2 campaign=1 attrs=120 start
+2026-12-02T05:40:55.246325+00:00 E2 campaign=1 attrs=120 warmup=5 completed
+2026-12-02T05:43:31.926695+00:00 E2 campaign=1 attrs=120 sample=30 completed
+2026-12-02T05:43:31.931335+00:00 E2 campaign=1 attrs=16 start
+2026-12-02T05:45:15.256476+00:00 E2 campaign=1 attrs=16 warmup=5 completed
+2026-12-02T05:45:55.523227+00:00 E2 campaign=1 attrs=16 sample=30 completed
+2026-12-02T05:45:55.532914+00:00 E2 campaign=1 attrs=32 start
+2026-12-02T05:47:24.090681+00:00 E2 campaign=1 attrs=32 warmup=5 completed
+2026-12-02T05:48:22.351819+00:00 E2 campaign=1 attrs=32 sample=30 completed
+2026-12-02T05:48:22.359073+00:00 E2 campaign=1 attrs=64 start
+2026-12-02T05:49:33.405647+00:00 E2 campaign=1 attrs=64 warmup=5 completed
+2026-12-02T05:51:07.387097+00:00 E2 campaign=1 attrs=64 sample=30 completed
+2026-12-02T05:51:08.042925+00:00 E2 campaign=2 attrs=64 start
+2026-12-02T05:52:28.799595+00:00 E2 campaign=2 attrs=64 warmup=5 completed
+2026-12-02T05:54:02.795821+00:00 E2 campaign=2 attrs=64 sample=30 completed
+2026-12-02T05:54:02.800103+00:00 E2 campaign=2 attrs=32 start
+2026-12-02T05:55:20.202333+00:00 E2 campaign=2 attrs=32 warmup=5 completed
+2026-12-02T05:56:18.310717+00:00 E2 campaign=2 attrs=32 sample=30 completed
+2026-12-02T05:56:18.314508+00:00 E2 campaign=2 attrs=120 start
+2026-12-02T05:58:29.829727+00:00 E2 campaign=2 attrs=120 warmup=5 completed
+2026-12-02T06:01:06.537135+00:00 E2 campaign=2 attrs=120 sample=30 completed
+2026-12-02T06:01:06.542293+00:00 E2 campaign=2 attrs=16 start
+2026-12-02T06:02:15.127801+00:00 E2 campaign=2 attrs=16 warmup=5 completed
+2026-12-02T06:02:55.297192+00:00 E2 campaign=2 attrs=16 sample=30 completed
+2026-12-02T06:02:55.925536+00:00 E2 campaign=3 attrs=32 start
+2026-12-02T06:04:08.050997+00:00 E2 campaign=3 attrs=32 warmup=5 completed
+2026-12-02T06:05:06.147859+00:00 E2 campaign=3 attrs=32 sample=30 completed
+2026-12-02T06:05:06.151244+00:00 E2 campaign=3 attrs=64 start
+2026-12-02T06:07:02.916427+00:00 E2 campaign=3 attrs=64 warmup=5 completed
+2026-12-02T06:08:36.910765+00:00 E2 campaign=3 attrs=64 sample=30 completed
+2026-12-02T06:08:36.916803+00:00 E2 campaign=3 attrs=120 start
+2026-12-02T06:10:01.779868+00:00 E2 campaign=3 attrs=120 warmup=5 completed
+2026-12-02T06:12:38.524200+00:00 E2 campaign=3 attrs=120 sample=30 completed
+2026-12-02T06:12:38.533442+00:00 E2 campaign=3 attrs=16 start
+2026-12-02T06:13:58.975357+00:00 E2 campaign=3 attrs=16 warmup=5 completed
+2026-12-02T06:14:39.062233+00:00 E2 campaign=3 attrs=16 sample=30 completed
+2026-12-02T06:14:39.692888+00:00 E2 campaign=4 attrs=32 start
+2026-12-02T06:15:28.759530+00:00 E2 campaign=4 attrs=32 warmup=5 completed
+2026-12-02T06:16:26.887871+00:00 E2 campaign=4 attrs=32 sample=30 completed
+2026-12-02T06:16:26.890925+00:00 E2 campaign=4 attrs=120 start
+2026-12-02T06:18:21.830500+00:00 E2 campaign=4 attrs=120 warmup=5 completed
+2026-12-02T06:20:58.367400+00:00 E2 campaign=4 attrs=120 sample=30 completed
+2026-12-02T06:20:58.373711+00:00 E2 campaign=4 attrs=16 start
+2026-12-02T06:22:09.252037+00:00 E2 campaign=4 attrs=16 warmup=5 completed
+2026-12-02T06:22:49.457720+00:00 E2 campaign=4 attrs=16 sample=30 completed
+2026-12-02T06:22:49.460415+00:00 E2 campaign=4 attrs=64 start
+2026-12-02T06:24:18.805838+00:00 E2 campaign=4 attrs=64 warmup=5 completed
+2026-12-02T06:25:52.653700+00:00 E2 campaign=4 attrs=64 sample=30 completed
+2026-12-02T06:25:53.284321+00:00 E2 campaign=5 attrs=120 start
+2026-12-02T06:27:40.835349+00:00 E2 campaign=5 attrs=120 warmup=5 completed
+2026-12-02T06:30:17.352719+00:00 E2 campaign=5 attrs=120 sample=30 completed
+2026-12-02T06:30:17.358475+00:00 E2 campaign=5 attrs=16 start
+2026-12-02T06:31:14.125719+00:00 E2 campaign=5 attrs=16 warmup=5 completed
+2026-12-02T06:31:54.211386+00:00 E2 campaign=5 attrs=16 sample=30 completed
+2026-12-02T06:31:54.216490+00:00 E2 campaign=5 attrs=32 start
+2026-12-02T06:32:46.570241+00:00 E2 campaign=5 attrs=32 warmup=5 completed
+2026-12-02T06:33:44.554892+00:00 E2 campaign=5 attrs=32 sample=30 completed
+2026-12-02T06:33:44.558890+00:00 E2 campaign=5 attrs=64 start
+2026-12-02T06:34:57.392175+00:00 E2 campaign=5 attrs=64 warmup=5 completed
+2026-12-02T06:36:31.219361+00:00 E2 campaign=5 attrs=64 sample=30 completed
+2026-12-02T06:36:31.869614+00:00 E3 campaign=1 attrs=8 start
+2026-12-02T06:39:02.891658+00:00 E3 campaign=1 warmup=1/5 written
+2026-12-02T06:40:37.690936+00:00 E3 campaign=1 warmup=2/5 written
+2026-12-02T06:42:12.312508+00:00 E3 campaign=1 warmup=3/5 written
+2026-12-02T06:43:46.929793+00:00 E3 campaign=1 warmup=4/5 written
+2026-12-02T06:45:21.554104+00:00 E3 campaign=1 warmup=5/5 written
+2026-12-02T06:46:56.198497+00:00 E3 campaign=1 sample=1/30 written
+2026-12-02T06:48:30.817000+00:00 E3 campaign=1 sample=2/30 written
+2026-12-02T06:50:05.450391+00:00 E3 campaign=1 sample=3/30 written
+2026-12-02T06:51:40.093133+00:00 E3 campaign=1 sample=4/30 written
+2026-12-02T06:53:14.729614+00:00 E3 campaign=1 sample=5/30 written
+2026-12-02T06:54:49.349923+00:00 E3 campaign=1 sample=6/30 written
+2026-12-02T06:56:23.958845+00:00 E3 campaign=1 sample=7/30 written
+2026-12-02T06:57:58.631455+00:00 E3 campaign=1 sample=8/30 written
+2026-12-02T06:59:33.895572+00:00 E3 campaign=1 sample=9/30 written
+2026-12-02T07:01:09.472014+00:00 E3 campaign=1 sample=10/30 written
+2026-12-02T07:02:45.004596+00:00 E3 campaign=1 sample=11/30 written
+2026-12-02T07:04:19.865153+00:00 E3 campaign=1 sample=12/30 written
+2026-12-02T07:05:54.505500+00:00 E3 campaign=1 sample=13/30 written
+2026-12-02T07:07:29.129712+00:00 E3 campaign=1 sample=14/30 written
+2026-12-02T07:09:03.806985+00:00 E3 campaign=1 sample=15/30 written
+2026-12-02T07:10:38.428768+00:00 E3 campaign=1 sample=16/30 written
+2026-12-02T07:12:13.077207+00:00 E3 campaign=1 sample=17/30 written
+2026-12-02T07:13:47.710171+00:00 E3 campaign=1 sample=18/30 written
+2026-12-02T07:15:22.345934+00:00 E3 campaign=1 sample=19/30 written
+2026-12-02T07:16:57.174030+00:00 E3 campaign=1 sample=20/30 written
+2026-12-02T07:18:32.734771+00:00 E3 campaign=1 sample=21/30 written
+2026-12-02T07:20:08.287275+00:00 E3 campaign=1 sample=22/30 written
+2026-12-02T07:21:43.825834+00:00 E3 campaign=1 sample=23/30 written
+2026-12-02T07:23:19.370198+00:00 E3 campaign=1 sample=24/30 written
+2026-12-02T07:24:54.917580+00:00 E3 campaign=1 sample=25/30 written
+2026-12-02T07:26:30.454117+00:00 E3 campaign=1 sample=26/30 written
+2026-12-02T07:28:05.998547+00:00 E3 campaign=1 sample=27/30 written
+2026-12-02T07:29:41.547501+00:00 E3 campaign=1 sample=28/30 written
+2026-12-02T07:31:17.086325+00:00 E3 campaign=1 sample=29/30 written
+2026-12-02T07:32:52.607736+00:00 E3 campaign=1 sample=30/30 written
+2026-12-02T07:32:53.266776+00:00 E3 campaign=2 attrs=8 start
+2026-12-02T07:35:14.135434+00:00 E3 campaign=2 warmup=1/5 written
+2026-12-02T07:36:49.616971+00:00 E3 campaign=2 warmup=2/5 written
+2026-12-02T07:38:25.094431+00:00 E3 campaign=2 warmup=3/5 written
+2026-12-02T07:40:00.562543+00:00 E3 campaign=2 warmup=4/5 written
+2026-12-02T07:41:36.020749+00:00 E3 campaign=2 warmup=5/5 written
+2026-12-02T07:43:11.484401+00:00 E3 campaign=2 sample=1/30 written
+2026-12-02T07:44:46.960457+00:00 E3 campaign=2 sample=2/30 written
+2026-12-02T07:46:22.432361+00:00 E3 campaign=2 sample=3/30 written
+2026-12-02T07:47:57.918040+00:00 E3 campaign=2 sample=4/30 written
+2026-12-02T07:49:33.367465+00:00 E3 campaign=2 sample=5/30 written
+2026-12-02T07:51:08.820237+00:00 E3 campaign=2 sample=6/30 written
+2026-12-02T07:52:44.276360+00:00 E3 campaign=2 sample=7/30 written
+2026-12-02T07:54:19.721369+00:00 E3 campaign=2 sample=8/30 written
+2026-12-02T07:55:55.164794+00:00 E3 campaign=2 sample=9/30 written
+2026-12-02T07:57:30.628129+00:00 E3 campaign=2 sample=10/30 written
+2026-12-02T07:59:06.091626+00:00 E3 campaign=2 sample=11/30 written
+2026-12-02T08:00:41.552007+00:00 E3 campaign=2 sample=12/30 written
+2026-12-02T08:02:17.020679+00:00 E3 campaign=2 sample=13/30 written
+2026-12-02T08:03:52.483156+00:00 E3 campaign=2 sample=14/30 written
+2026-12-02T08:05:27.937299+00:00 E3 campaign=2 sample=15/30 written
+2026-12-02T08:07:03.406461+00:00 E3 campaign=2 sample=16/30 written
+2026-12-02T08:08:38.850828+00:00 E3 campaign=2 sample=17/30 written
+2026-12-02T08:10:14.184807+00:00 E3 campaign=2 sample=18/30 written
+2026-12-02T08:11:48.811301+00:00 E3 campaign=2 sample=19/30 written
+2026-12-02T08:13:23.409034+00:00 E3 campaign=2 sample=20/30 written
+2026-12-02T08:14:57.991171+00:00 E3 campaign=2 sample=21/30 written
+2026-12-02T08:16:32.571390+00:00 E3 campaign=2 sample=22/30 written
+2026-12-02T08:18:07.159300+00:00 E3 campaign=2 sample=23/30 written
+2026-12-02T08:19:41.741005+00:00 E3 campaign=2 sample=24/30 written
+2026-12-02T08:21:16.391197+00:00 E3 campaign=2 sample=25/30 written
+2026-12-02T08:22:51.873376+00:00 E3 campaign=2 sample=26/30 written
+2026-12-02T08:24:26.763359+00:00 E3 campaign=2 sample=27/30 written
+2026-12-02T08:26:02.285914+00:00 E3 campaign=2 sample=28/30 written
+2026-12-02T08:27:37.777990+00:00 E3 campaign=2 sample=29/30 written
+2026-12-02T08:29:13.272518+00:00 E3 campaign=2 sample=30/30 written
+2026-12-02T08:29:13.928415+00:00 E3 campaign=3 attrs=8 start
+2026-12-02T08:31:39.782176+00:00 E3 campaign=3 warmup=1/5 written
+2026-12-02T08:33:15.259484+00:00 E3 campaign=3 warmup=2/5 written
+2026-12-02T08:34:50.752766+00:00 E3 campaign=3 warmup=3/5 written
+2026-12-02T08:36:26.257822+00:00 E3 campaign=3 warmup=4/5 written
+2026-12-02T08:38:01.753167+00:00 E3 campaign=3 warmup=5/5 written
+2026-12-02T08:39:37.254881+00:00 E3 campaign=3 sample=1/30 written
+2026-12-02T08:41:12.746884+00:00 E3 campaign=3 sample=2/30 written
+2026-12-02T08:42:48.218482+00:00 E3 campaign=3 sample=3/30 written
+2026-12-02T08:44:23.673086+00:00 E3 campaign=3 sample=4/30 written
+2026-12-02T08:45:59.140035+00:00 E3 campaign=3 sample=5/30 written
+2026-12-02T08:47:34.609763+00:00 E3 campaign=3 sample=6/30 written
+2026-12-02T08:49:10.081901+00:00 E3 campaign=3 sample=7/30 written
+2026-12-02T08:50:45.551074+00:00 E3 campaign=3 sample=8/30 written
+2026-12-02T08:52:20.798246+00:00 E3 campaign=3 sample=9/30 written
+2026-12-02T08:53:55.372720+00:00 E3 campaign=3 sample=10/30 written
+2026-12-02T08:55:29.948817+00:00 E3 campaign=3 sample=11/30 written
+2026-12-02T08:57:04.536814+00:00 E3 campaign=3 sample=12/30 written
+2026-12-02T08:58:39.120773+00:00 E3 campaign=3 sample=13/30 written
+2026-12-02T09:00:13.696810+00:00 E3 campaign=3 sample=14/30 written
+2026-12-02T09:01:48.269282+00:00 E3 campaign=3 sample=15/30 written
+2026-12-02T09:03:22.838498+00:00 E3 campaign=3 sample=16/30 written
+2026-12-02T09:04:57.392900+00:00 E3 campaign=3 sample=17/30 written
+2026-12-02T09:06:31.952625+00:00 E3 campaign=3 sample=18/30 written
+2026-12-02T09:08:06.516987+00:00 E3 campaign=3 sample=19/30 written
+2026-12-02T09:09:41.089001+00:00 E3 campaign=3 sample=20/30 written
+2026-12-02T09:11:15.666130+00:00 E3 campaign=3 sample=21/30 written
+2026-12-02T09:12:50.241018+00:00 E3 campaign=3 sample=22/30 written
+2026-12-02T09:14:24.806249+00:00 E3 campaign=3 sample=23/30 written
+2026-12-02T09:15:59.370031+00:00 E3 campaign=3 sample=24/30 written
+2026-12-02T09:17:33.943218+00:00 E3 campaign=3 sample=25/30 written
+2026-12-02T09:19:08.519457+00:00 E3 campaign=3 sample=26/30 written
+2026-12-02T09:20:43.084033+00:00 E3 campaign=3 sample=27/30 written
+2026-12-02T09:22:17.647699+00:00 E3 campaign=3 sample=28/30 written
+2026-12-02T09:23:52.212342+00:00 E3 campaign=3 sample=29/30 written
+2026-12-02T09:25:26.786531+00:00 E3 campaign=3 sample=30/30 written
+2026-12-02T09:25:27.381418+00:00 E3 campaign=4 attrs=8 start
+2026-12-02T09:27:47.223954+00:00 E3 campaign=4 warmup=1/5 written
+2026-12-02T09:29:21.803205+00:00 E3 campaign=4 warmup=2/5 written
+2026-12-02T09:30:56.382286+00:00 E3 campaign=4 warmup=3/5 written
+2026-12-02T09:32:30.953511+00:00 E3 campaign=4 warmup=4/5 written
+2026-12-02T09:34:05.545323+00:00 E3 campaign=4 warmup=5/5 written
+2026-12-02T09:35:40.125946+00:00 E3 campaign=4 sample=1/30 written
+2026-12-02T09:37:14.710194+00:00 E3 campaign=4 sample=2/30 written
+2026-12-02T09:38:49.297591+00:00 E3 campaign=4 sample=3/30 written
+2026-12-02T09:40:23.892114+00:00 E3 campaign=4 sample=4/30 written
+2026-12-02T09:41:58.490419+00:00 E3 campaign=4 sample=5/30 written
+2026-12-02T09:43:33.082635+00:00 E3 campaign=4 sample=6/30 written
+2026-12-02T09:45:07.708781+00:00 E3 campaign=4 sample=7/30 written
+2026-12-02T09:46:42.417453+00:00 E3 campaign=4 sample=8/30 written
+2026-12-02T09:48:17.939909+00:00 E3 campaign=4 sample=9/30 written
+2026-12-02T09:49:53.444766+00:00 E3 campaign=4 sample=10/30 written
+2026-12-02T09:51:28.951241+00:00 E3 campaign=4 sample=11/30 written
+2026-12-02T09:53:04.451728+00:00 E3 campaign=4 sample=12/30 written
+2026-12-02T09:54:39.956032+00:00 E3 campaign=4 sample=13/30 written
+2026-12-02T09:56:15.441086+00:00 E3 campaign=4 sample=14/30 written
+2026-12-02T09:57:50.932041+00:00 E3 campaign=4 sample=15/30 written
+2026-12-02T09:59:26.443693+00:00 E3 campaign=4 sample=16/30 written
+2026-12-02T10:01:01.943767+00:00 E3 campaign=4 sample=17/30 written
+2026-12-02T10:02:37.462741+00:00 E3 campaign=4 sample=18/30 written
+2026-12-02T10:04:12.970233+00:00 E3 campaign=4 sample=19/30 written
+2026-12-02T10:05:48.475792+00:00 E3 campaign=4 sample=20/30 written
+2026-12-02T10:07:24.002533+00:00 E3 campaign=4 sample=21/30 written
+2026-12-02T10:08:59.536476+00:00 E3 campaign=4 sample=22/30 written
+2026-12-02T10:10:35.068798+00:00 E3 campaign=4 sample=23/30 written
+2026-12-02T10:12:10.626801+00:00 E3 campaign=4 sample=24/30 written
+2026-12-02T10:13:45.469038+00:00 E3 campaign=4 sample=25/30 written
+2026-12-02T10:15:20.058856+00:00 E3 campaign=4 sample=26/30 written
+2026-12-02T10:16:54.664537+00:00 E3 campaign=4 sample=27/30 written
+2026-12-02T10:18:29.260525+00:00 E3 campaign=4 sample=28/30 written
+2026-12-02T10:20:04.413405+00:00 E3 campaign=4 sample=29/30 written
+2026-12-02T10:21:39.928664+00:00 E3 campaign=4 sample=30/30 written
+2026-12-02T10:21:40.596350+00:00 E3 campaign=5 attrs=8 start
+2026-12-02T10:25:00.296358+00:00 E3 campaign=5 warmup=1/5 written
+2026-12-02T10:26:35.765956+00:00 E3 campaign=5 warmup=2/5 written
+2026-12-02T10:28:11.247609+00:00 E3 campaign=5 warmup=3/5 written
+2026-12-02T10:29:46.730904+00:00 E3 campaign=5 warmup=4/5 written
+2026-12-02T10:31:22.224413+00:00 E3 campaign=5 warmup=5/5 written
+2026-12-02T10:32:57.713316+00:00 E3 campaign=5 sample=1/30 written
+2026-12-02T10:34:33.193632+00:00 E3 campaign=5 sample=2/30 written
+2026-12-02T10:36:08.682009+00:00 E3 campaign=5 sample=3/30 written
+2026-12-02T10:37:44.188123+00:00 E3 campaign=5 sample=4/30 written
+2026-12-02T10:39:19.679167+00:00 E3 campaign=5 sample=5/30 written
+2026-12-02T10:40:55.174485+00:00 E3 campaign=5 sample=6/30 written
+2026-12-02T10:42:30.661140+00:00 E3 campaign=5 sample=7/30 written
+2026-12-02T10:44:06.150774+00:00 E3 campaign=5 sample=8/30 written
+2026-12-02T10:45:41.647602+00:00 E3 campaign=5 sample=9/30 written
+2026-12-02T10:47:17.111625+00:00 E3 campaign=5 sample=10/30 written
+2026-12-02T10:48:52.585090+00:00 E3 campaign=5 sample=11/30 written
+2026-12-02T10:50:28.050627+00:00 E3 campaign=5 sample=12/30 written
+2026-12-02T10:52:03.512318+00:00 E3 campaign=5 sample=13/30 written
+2026-12-02T10:53:38.982107+00:00 E3 campaign=5 sample=14/30 written
+2026-12-02T10:55:14.445221+00:00 E3 campaign=5 sample=15/30 written
+2026-12-02T10:56:49.913631+00:00 E3 campaign=5 sample=16/30 written
+2026-12-02T10:58:25.379533+00:00 E3 campaign=5 sample=17/30 written
+2026-12-02T11:00:00.828196+00:00 E3 campaign=5 sample=18/30 written
+2026-12-02T11:01:36.273334+00:00 E3 campaign=5 sample=19/30 written
+2026-12-02T11:03:10.927652+00:00 E3 campaign=5 sample=20/30 written
+2026-12-02T11:04:45.511983+00:00 E3 campaign=5 sample=21/30 written
+2026-12-02T11:06:20.093456+00:00 E3 campaign=5 sample=22/30 written
+2026-12-02T11:07:54.670104+00:00 E3 campaign=5 sample=23/30 written
+2026-12-02T11:09:29.263479+00:00 E3 campaign=5 sample=24/30 written
+2026-12-02T11:11:03.860794+00:00 E3 campaign=5 sample=25/30 written
+2026-12-02T11:12:38.444871+00:00 E3 campaign=5 sample=26/30 written
+2026-12-02T11:14:13.017139+00:00 E3 campaign=5 sample=27/30 written
+2026-12-02T11:15:47.591988+00:00 E3 campaign=5 sample=28/30 written
+2026-12-02T11:17:22.177809+00:00 E3 campaign=5 sample=29/30 written
+2026-12-02T11:18:56.765442+00:00 E3 campaign=5 sample=30/30 written

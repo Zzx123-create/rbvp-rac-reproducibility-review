@@ -1,0 +1,27 @@
+{
+  "seed": 20260712,
+  "suites": ["components", "sessions", "concurrency"],
+  "attributes_per_vc": [8, 16],
+  "access_counts": [1, 10, 20],
+  "warmup": 2,
+  "repetitions": 10,
+  "baseline_schemes": [
+    "full_rbvp_each_access",
+    "bearer_fixed",
+    "pop_fixed",
+    "adaptive_pop_dual"
+  ],
+  "ablation_schemes": [
+    "adaptive_pop_dual",
+    "abl_no_context_binding",
+    "abl_no_pop",
+    "abl_fixed_ttl",
+    "abl_no_vc_rac_link",
+    "abl_no_state_sequence"
+  ],
+  "revocation_capacity": 100,
+  "concurrency_levels": [1, 10, 25, 50],
+  "requests_per_worker": 20,
+  "concurrency_repetitions": 5,
+  "output_dir": "results_resource"
+}

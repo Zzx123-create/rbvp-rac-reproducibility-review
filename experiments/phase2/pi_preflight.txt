@@ -1,0 +1,146 @@
+Preflight (read-only; prior to timed runs)
+
+along
+aarch64
+Filesystem      1B-blocks       Used Available Use% Mounted on
+/dev/mmcblk0p2 7079096320 6573133824 125542400  99% /
+22M	/home/lab/RBVP_RAC/phase1_20261202_7zj3k2
+0.44 0.41 0.53 1/375 11280
+               total        used        free      shared  buff/cache   available
+Mem:         3882992     1186776     1016128       22908     1780468     2696216
+Swap:         204796           0      204796
+/usr/bin/vcgencmd
+temp=47.7'C
+throttled=0x0
+1000000
+    PID COMMAND         %CPU %MEM   RSS
+  11285 ps               200  0.1  4224
+   9402 MainThread      20.1 12.7 493760
+  11267 sshd            18.9  0.2  9856
+  11275 bash            16.6  0.0  3072
+   9359 code-8a14f0cc1b  7.9  0.5 22248
+   9340 sshd             6.4  0.1  7176
+   9130 MainThread       0.8  4.7 184144
+   9173 MainThread       0.3  4.3 169140
+   9193 MainThread       0.2  2.0 79464
+   9413 MainThread       0.1  1.7 68796
+   9434 copilot-runtime  0.1  2.5 97884
+    985 wf-panel-pi      0.0  1.6 62928
+    428 kworker/u13:2-b  0.0  0.0     0
+    656 NetworkManager   0.0  0.4 18996
+  11150 kworker/0:1-eve  0.0  0.0     0
+    657 wpa_supplicant   0.0  0.2 10624
+8c194589bf2c786a9028d54e27ef0b208320ab3453a256d4434cc4942e172147  configs/paper.json
+6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2  ../ORIGINAL.sha256
+Python 3.11.2
+
+
+Background snapshots
+
+top - 13:26:07 up 5 days, 14:02,  2 users,  load average: 0.45, 0.41, 0.52
+Tasks: 209 total,   2 running, 207 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.5 us, 12.5 sy,  0.0 ni, 75.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3792.0 total,    987.7 free,   1163.5 used,   1738.9 buff/cache     
+MiB Swap:    200.0 total,    200.0 free,      0.0 used.   2628.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   9402 along     20   0   17.8g 495936  57856 R  17.6  12.8   9:09.96 MainThread
+   9340 along     20   0   20492   7176   4736 S  11.8   0.2   2:57.15 sshd
+   9359 along     20   0   46340  22248  15872 S   5.9   0.6   3:37.01 code-8a14f0cc1b
+  11300 along     20   0   11708   4864   2816 R   5.9   0.1   0:00.03 top
+      1 root      20   0  168752  11560   8408 S   0.0   0.3   0:10.59 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.35 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+     11 root      20   0       0      0      0 I   0.0   0.0   0:01.39 kworker/u8:0-ext4-rsv-conversion
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_rude_kthread
+     15 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_trace_kthread
+     16 root      20   0       0      0      0 S   0.0   0.0   0:00.55 ksoftirqd/0
+     17 root      20   0       0      0      0 I   0.0   0.0   0:11.89 rcu_preempt
+     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 migration/0
+     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0
+     20 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1
+     21 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 migration/1
+     22 root      20   0       0      0      0 S   0.0   0.0   0:00.11 ksoftirqd/1
+     25 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/2
+     26 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 migration/2
+     27 root      20   0       0      0      0 S   0.0   0.0   0:00.09 ksoftirqd/2
+     30 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/3
+     31 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 migration/3
+     32 root      20   0       0      0      0 S   0.0   0.0   0:00.09 ksoftirqd/3
+     39 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kdevtmpfs
+     40 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-inet_
+     42 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kauditd
+     44 root      20   0       0      0      0 S   0.0   0.0   0:00.47 khungtaskd
+     45 root      20   0       0      0      0 S   0.0   0.0   0:00.00 oom_reaper
+     46 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-write
+     47 root      20   0       0      0      0 S   0.0   0.0   0:15.00 kcompactd0
+     48 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kinte
+     49 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kbloc
+     50 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-blkcg
+     52 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 watchdogd
+     56 root       0 -20       0      0      0 I   0.0   0.0   0:00.23 kworker/3:1H-kblockd
+     57 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rpcio
+     58 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-xprti
+     61 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kswapd0
+     62 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-nfsio
+     63 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kthro
+     65 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/27-aerdrv
+     66 root      20   0       0      0      0 S   0.0   0.0   0:00.26 hwrng
+     67 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-iscsi
+     68 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-nvme-
+     69 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-nvme-
+     70 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-nvme-
+     72 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-DWC N
+     73 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-uas
+     74 root       1 -19       0      0      0 S   0.0   0.0   0:00.00 vchiq-slot/0
+     75 root       1 -19       0      0      0 S   0.0   0.0   0:00.00 vchiq-recy/0
+     76 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 vchiq-sync/0
+     78 root       0 -20       0      0      0 I   0.0   0.0   0:00.02 kworker/u13:0-hci0
+     79 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/u14:0
+     80 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/u15:0
+     81 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/u16:0
+     82 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/u17:0
+     84 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-sdhci
+     85 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/37-mmc0
+     94 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mmc_c
+    111 root       0 -20       0      0      0 I   0.0   0.0   0:00.32 kworker/1:1H-kblockd
+    132 root       0 -20       0      0      0 I   0.0   0.0   0:00.24 kworker/2:1H-kblockd
+    158 root      -2   0       0      0      0 S   0.0   0.0   0:00.55 v3d_bin
+    159 root      -2   0       0      0      0 S   0.0   0.0   0:00.72 v3d_render
+    160 root      -2   0       0      0      0 S   0.0   0.0   0:00.00 v3d_tfu
+    163 root      -2   0       0      0      0 S   0.0   0.0   0:00.00 v3d_csd
+    164 root      -2   0       0      0      0 S   0.0   0.0   0:00.00 v3d_cache_clean
+    166 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/40-vc4 hdmi hpd connected
+    167 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/41-vc4 hdmi hpd disconnected
+    168 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cec-vc4-hdmi-0
+    169 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/42-vc4 hdmi cec rx
+    170 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/43-vc4 hdmi cec tx
+    171 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/44-vc4 hdmi hpd connected
+    172 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/45-vc4 hdmi hpd disconnected
+    173 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cec-vc4-hdmi-1
+    174 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/46-vc4 hdmi cec rx
+    175 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/47-vc4 hdmi cec tx
+    178 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 card1-crtc0
+    179 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 card1-crtc1
+    180 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 card1-crtc2
+    181 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 card1-crtc3
+    182 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 card1-crtc4
+    183 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 card1-crtc5
+
+VSCODE_PROCESSES
+   9130    9126 MainThread         3216       27 184144
+   9173    9130 MainThread         3212       11 169140
+   9193    9130 MainThread         3212        6 79464
+   9359    9341 code-8a14f0cc1b    2735      217 22248
+   9402    9130 MainThread         2734      549 495936
+   9413    9130 MainThread         2734        4 68796
+   9434    9173 copilot-runtime    2732        3 97884
+
+
+Planning envelope: < 8 MiB CSV/log/temporary files; 64 MiB minimum free bytes during execution; no repository duplication.

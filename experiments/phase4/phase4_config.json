@@ -1,0 +1,99 @@
+{
+  "v4_1_0_manifest_sha256": "6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2",
+  "scheme": "adaptive_pop_dual",
+  "attrs_per_credential": 8,
+  "registered_capacity_per_credential": 1000,
+  "risk_pre_event_bp": 1000,
+  "risk_event_bp": 7000,
+  "event_trigger_after_initial_read_target_s": 4.8,
+  "nominal_risk_ttl_s": 50,
+  "registry_poll_interval_s": 0.5,
+  "registry_max_stale_s": 3.0,
+  "risk_thresholds_bp": [
+    3000,
+    6000,
+    8000
+  ],
+  "risk_ttl_parameters": {
+    "min_s": 5,
+    "max_s": 60,
+    "beta": 2
+  },
+  "low_risk_source_max_reads_per_minute": 120,
+  "scenario_parameter_fields": [
+    "fault_mode",
+    "controlled_delay_ms",
+    "target_probe_interval_s",
+    "expected_reason"
+  ],
+  "pilot_n_per_scenario": 3,
+  "formal_blocks": 3,
+  "formal_A3_trials_per_block": 2,
+  "formal_other_trials_per_block": 10,
+  "scenario_parameters": {
+    "A1": [
+      "normal",
+      0,
+      0.01,
+      "rac_suspended"
+    ],
+    "A2-100": [
+      "delay",
+      100,
+      0.01,
+      "rac_suspended"
+    ],
+    "A2-500": [
+      "delay",
+      500,
+      0.01,
+      "rac_suspended"
+    ],
+    "A2-1000": [
+      "delay",
+      1000,
+      0.012,
+      "rac_suspended"
+    ],
+    "A3": [
+      "drop",
+      0,
+      0.5,
+      "rac_expired"
+    ],
+    "B1": [
+      "normal",
+      0,
+      0.01,
+      "stale_revocation_registry_version"
+    ],
+    "B2-100": [
+      "delay",
+      100,
+      0.012,
+      "stale_revocation_registry_version"
+    ],
+    "B2-500": [
+      "delay",
+      500,
+      0.02,
+      "stale_revocation_registry_version"
+    ],
+    "B2-1000": [
+      "delay",
+      1000,
+      0.02,
+      "stale_revocation_registry_version"
+    ],
+    "B3": [
+      "unavailable",
+      4600,
+      0.045,
+      "stale_registry_cache"
+    ]
+  },
+  "seed": 20261203,
+  "primary_clock": "Windows perf_counter_ns, measured subprocess domain calibration",
+  "activation_definitions": "L is capped at 0 before event; U is first effective non-read gate end; inclusive with tolerance",
+  "statistics": "trial-level arithmetic mean, sample SD (n-1), median and nearest-rank P95 ceil(0.95n), maximum; all identifiable observations included"
+}

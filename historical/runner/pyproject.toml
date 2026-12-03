@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssi-rac-experiment"
+version = "4.1.0"
+description = "Paper-oriented risk-bound AnonCreds, adaptive PoP-RAC, multi-holder lifecycle, baselines, ablations, and dual-revocation experiments"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "anoncreds==0.2.3",
+  "cryptography==46.0.3",
+  "pandas==2.3.3",
+  "scipy==1.16.3",
+  "matplotlib==3.10.7",
+  "psutil==7.1.3"
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+
+[project.scripts]
+ssi-rac-run = "ssi_rac.experiments:main"
+ssi-rac-analyze = "ssi_rac.analyze:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"

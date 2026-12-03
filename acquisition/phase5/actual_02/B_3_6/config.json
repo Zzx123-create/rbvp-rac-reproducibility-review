@@ -1,0 +1,9 @@
+{
+  "run_id": "B_3_6",
+  "suite": "frequency",
+  "n": 10,
+  "hz": 6,
+  "duration": 140,
+  "backoff_ms": 0,
+  "seed": 1183824677
+}

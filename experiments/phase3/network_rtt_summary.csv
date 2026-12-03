@@ -1,0 +1,2 @@
+mtls_echo_ms_n,mtls_echo_ms_mean,mtls_echo_ms_sd,mtls_echo_ms_median,mtls_echo_ms_p95,mtls_echo_ms_mean_ci95_lower,mtls_echo_ms_mean_ci95_upper
+50,1.17557196,0.8613865112968992,0.958764,2.272388,1.06952102,1.36502078

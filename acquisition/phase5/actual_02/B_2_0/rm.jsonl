@@ -1,0 +1,2 @@
+{"kind":"issuer_provision_begin","mono_ns":392620237486000,"utc_ns":1796243057327360500,"sample_ns":1000,"holders":11,"capacity":1000,"attrs":8}
+{"kind":"issuer_provision_end","mono_ns":392633830146500,"utc_ns":1796243070919082700,"sample_ns":1200,"registry_versions":{"revreg:id:8:1":0,"revreg:cap:8:1":0,"revreg:sta:8:1":0}}

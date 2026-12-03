@@ -1,0 +1,22 @@
+﻿class,historical_perturbation,test_actor_capability,expected_enforcement,core_check,historical_experiments_py_line,security_property,campaign_count,samples_per_campaign,formal_count,accepted_count,unexpected_count,rejection_reason_counts
+rbvp_replay,原完整 RBVP 与挑战重复使用,已捕获先前成功的呈现,Verifier 挑战已消耗,core.py:390–411 / anoncreds_system.py:910–921,1551,会话新鲜性,5,30/30/30/30/30,150,0,0,replay_nonce=150
+mixed_holder_credentials,同一呈现混用两个 Holder 的凭证,不同 link secret 的实验凭证,联合证明共同隐藏 link secret,anoncreds_system.py:1015–1094,1571,同一 Holder 绑定,5,30/30/30/30/30,150,0,0,link_secret_mismatch=150
+epk_substitution_and_resign,旧证明对应的会话公钥被替换，PoP 由替换后的实验密钥签名,可重新签名、不能更改旧证明的实验参与方,证明请求的会话公钥绑定,"anoncreds_system.py:724–736,929–954",1600,证明与会话密钥绑定,5,30/30/30/30/30,150,0,0,anoncreds_proof_invalid_or_revoked=150
+revealed_raw_tamper,披露 raw 值改变而 encoded 值保留，满足外层签名测试前提,持本实验会话密钥，可更改展示数据,重新编码披露 raw 并对比 encoded,"anoncreds_system.py:883–898,980–994",1652,披露属性完整性,5,30/30/30/30/30,150,0,0,raw_encoded_mismatch:cap_action=14 / raw_encoded_mismatch:cap_policy_id=18 / raw_encoded_mismatch:cap_resource_id=13 / raw_encoded_mismatch:cap_sec_level=19 / raw_encoded_mismatch:id_device_class=28 / raw_encoded_mismatch:id_manufacturer=17 / raw_encoded_mismatch:sta_check=14 / raw_encoded_mismatch:sta_firmware=17 / raw_encoded_mismatch:sta_maintain=10
+pid_substitution,会话 pid 改变，保留证明并更新实验 PoP,持本实验会话密钥,CL proof request 绑定 pid,"anoncreds_system.py:724–736,929–954",1664,会话转录绑定,5,30/30/30/30/30,150,0,0,anoncreds_proof_invalid_or_revoked=150
+policy_context_substitution,改变 policy_id，夹具以匹配的假设预期上下文隔离证明层,持本实验会话密钥及测试夹具上下文控制,证明请求绑定完整上下文,"anoncreds_system.py:724–736,929–954",1671,策略转录绑定,5,30/30/30/30/30,150,0,0,anoncreds_proof_invalid_or_revoked=150
+stolen_token_new_request,被复制的 RAC 搭配无合法会话持有证明的新请求,仅持 RAC，无原会话私钥,PEP Ed25519 持有证明,access_control.py:613–626,1772,令牌持有者约束,5,30/30/30/30/30,150,0,0,holder_pop_invalid=150
+token_field_tamper,签名 RAC 的资源范围被改，PDP 签名保持原值,可更改 RAC 内容，不能获取 PDP 私钥,PDP 签名覆盖 RAC 内容,access_control.py:563–582,1801,RAC 完整性,5,30/30/30/30/30,150,0,0,invalid_pdp_signature=150
+cross_resource_token,合法 RAC 被用于范围外资源,具有合法 RAC 与该会话请求签名能力,资源授权范围判断,access_control.py:663–674,1826,权限范围,5,30/30/30/30/30,150,0,0,resource_out_of_scope=150
+access_request_replay,同一已通过请求再次提交,观察到合法已签名访问请求,请求 nonce 重放索引,"access_control.py:705–708,737–743",1859,持续访问重放保护,5,30/30/30/30/30,150,0,0,request_replay=150
+expired_token,使用到期边界上的已签名 RAC，夹具直接供给检查时钟,持旧 RAC 及合法 PoP,到期时间比较,access_control.py:643–655,1888,受限寿命,5,30/30/30/30/30,150,0,0,rac_expired=150
+forged_state_notice,改签名状态通知中的 status、notice nonce，保留原签名,可改通告，不具 PDP 私钥,PDP 状态通知验签,access_control.py:477–491,1917,软撤销真实性,5,30/30/30/30/30,150,0,0,invalid_state_notice_signature=150
+cross_audience_token_forward,向另一 audience 的 PEP 提交原合法请求,观察或持有既存请求与 token,RAC token 的本地 audience 比较,access_control.py:583–595,1947,接收方绑定,5,30/30/30/30/30,150,0,0,token_audience_mismatch=150
+request_payload_tamper,实际请求正文改变，签名内 body_hash 不变,可更改请求正文,重算正文 SHA-256 并比对,access_control.py:599–612,1977,正文完整性,5,30/30/30/30/30,150,0,0,body_hash_mismatch=150
+signed_state_rollback,先执行较新暂停通告，再提交仍为有效签名的较旧 active 通告,可重排真实通知，无 PDP 私钥,每 RAC 的 state_seq 单调性,access_control.py:497–514,2021,软状态回滚保护,5,30/30/30/30/30,150,0,0,stale_state_sequence=150
+stale_revocation_state_rollback,新撤销状态下提交旧时间戳的 RBVP,持旧呈现或旧注册表状态,当前撤销时间戳比较,anoncreds_system.py:923–927,2044,认证状态新鲜性,5,30/30/30/30/30,150,0,0,stale_revocation_timestamp=150
+revoked_vc_new_rbvp,状态 VC 撤销后仍提交该 Holder 的新 RBVP,持被撤销 Holder 自己的材料,CL 非撤销验证,anoncreds_system.py:929–954,2065,撤销凭证拒绝,5,30/30/30/30/30,150,0,0,anoncreds_proof_invalid_or_revoked=150
+old_token_after_vc_hard_revoke,使用版本推进之前签发的 RAC,已有签发成功的旧 RAC 和对应 PoP,PEP 注册表版本依赖,access_control.py:677–690,2092,硬撤销联动,5,30/30/30/30/30,150,0,0,stale_revocation_registry_version=150
+forged_revocation_state,更改签名注册表的版本字段，保留原签名,可修改快照，不具 RM 私钥,RM 快照签名验证,anoncreds_system.py:267–305,2131,注册表真实性,5,30/30/30/30/30,150,0,0,invalid_revocation_state_signature=150
+signed_revocation_state_rollback,接受更近的合法快照以后再提供合法旧签名状态,持历史合法快照，无 RM 私钥,快照时间戳和版本不回退,anoncreds_system.py:306–331,2157,注册表状态回滚保护,5,30/30/30/30/30,150,0,0,stale_revocation_state_timestamp=150
+rate_limit_exceeded,同一 RAC 的有效签名请求超过窗口配额，夹具固定检查时间,合法会话签名者,每 RAC 配额，PEP 原子记账,access_control.py:714–741,2200,速率义务,5,30/30/30/30/30,150,0,0,rate_limit_exceeded=150

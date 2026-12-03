@@ -1,0 +1,166 @@
+{
+  "seed": 20260810,
+  "suites": [
+    "lifecycle",
+    "components",
+    "sessions",
+    "ablations",
+    "risk",
+    "risk_loop",
+    "exposure",
+    "network",
+    "concurrency",
+    "full_auth_concurrency",
+    "dependency",
+    "revocation",
+    "attacks"
+  ],
+  "attributes_per_vc": [
+    8,
+    16,
+    32,
+    64,
+    120
+  ],
+  "access_counts": [
+    1,
+    5,
+    10,
+    20,
+    50
+  ],
+  "warmup": 5,
+  "repetitions": 30,
+  "baseline_schemes": [
+    "full_rbvp_each_access",
+    "bearer_fixed",
+    "pop_fixed",
+    "adaptive_pop_dual"
+  ],
+  "ablation_schemes": [
+    "adaptive_pop_dual",
+    "abl_no_context_binding",
+    "abl_no_pop",
+    "abl_fixed_ttl",
+    "abl_no_vc_rac_link",
+    "abl_no_state_sequence"
+  ],
+  "ablation_access_counts": [
+    1,
+    10,
+    50
+  ],
+  "ablation_warmup": 5,
+  "ablation_repetitions": 30,
+  "revocation_capacity": 1000,
+  "lifecycle_holder_counts": [
+    1,
+    5,
+    10,
+    25,
+    50
+  ],
+  "lifecycle_warmup": 0,
+  "lifecycle_repetitions": 10,
+  "hard_revocation_warmup": 2,
+  "hard_revocation_repetitions": 30,
+  "hard_revocation_vc_types": [
+    "ID",
+    "Cap",
+    "Sta"
+  ],
+  "soft_revocation_warmup": 5,
+  "soft_revocation_repetitions": 30,
+  "attack_repetitions": 30,
+  "risk_schemes": [
+    "bearer_fixed",
+    "pop_fixed",
+    "adaptive_pop_dual",
+    "abl_fixed_ttl"
+  ],
+  "risk_scenarios": [
+    "normal",
+    "request_burst",
+    "brute_force",
+    "firmware_degradation",
+    "gradual_drift",
+    "critical_violation",
+    "attack_recovery"
+  ],
+  "risk_windows": 60,
+  "risk_repetitions": 30,
+  "risk_monitor_interval_s": 1,
+  "closed_loop_scenarios": [
+    "request_burst",
+    "brute_force",
+    "attack_recovery",
+    "critical_violation"
+  ],
+  "closed_loop_windows": 60,
+  "closed_loop_repetitions": 30,
+  "exposure_schemes": [
+    "bearer_fixed",
+    "adaptive_pop_dual",
+    "abl_fixed_ttl"
+  ],
+  "exposure_initial_scores_bp": [
+    1000,
+    3000,
+    4000,
+    5500
+  ],
+  "exposure_event_score_bp": 7000,
+  "exposure_event_elapsed_ms": 5000,
+  "exposure_repetitions": 30,
+  "exposure_monitor_interval_ms": 1000,
+  "exposure_request_interval_ms": 100,
+  "network_profiles": [
+    "N0_local",
+    "N1_lan",
+    "N2_edge",
+    "N3_degraded",
+    "N4_constrained"
+  ],
+  "network_access_counts": [
+    1,
+    10,
+    20,
+    50
+  ],
+  "network_warmup": 3,
+  "network_repetitions": 30,
+  "concurrency_levels": [
+    1,
+    10,
+    25,
+    50,
+    100
+  ],
+  "requests_per_worker": 100,
+  "concurrency_warmup": 3,
+  "concurrency_repetitions": 20,
+  "full_auth_concurrency_levels": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "full_auth_requests_per_worker": 20,
+  "full_auth_concurrency_warmup": 2,
+  "full_auth_concurrency_repetitions": 10,
+  "active_rac_counts": [
+    100,
+    1000,
+    10000
+  ],
+  "dependency_target_fractions": [
+    0.01,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "dependency_warmup": 3,
+  "dependency_repetitions": 30,
+  "output_dir": "results_paper"
+}

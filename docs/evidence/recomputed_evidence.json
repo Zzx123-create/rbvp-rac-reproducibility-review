@@ -1,0 +1,560 @@
+{
+  "integrity": {
+    "P1 source": {
+      "listed": 72,
+      "mismatches": [],
+      "manifest_sha256": "6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2"
+    },
+    "P2 output": {
+      "listed": 22,
+      "mismatches": [],
+      "manifest_sha256": "d90dbd6f585a0275b3cf7f8bd6f1378cc17f9d79fad8649a9df3dd8402c4ca91"
+    },
+    "P3 output": {
+      "listed": 39,
+      "mismatches": [],
+      "manifest_sha256": "877d4d7de281cbd59969d1f62734a955884785a09e4c303d46892abdd56ce60b"
+    },
+    "P4 output": {
+      "listed": 25,
+      "mismatches": [],
+      "manifest_sha256": "8a90a55b6988bc9f8d6c70fbafb60a2307c1953e36acf097f231949173bfe58b"
+    },
+    "P5 output": {
+      "listed": 29,
+      "mismatches": [],
+      "manifest_sha256": "ca683c60c2f15ac240bc8db723c71b697f1a5d357ccc60ef20085a3d2a5f16c3"
+    }
+  },
+  "historical": {
+    "all_negative_rows": 14100,
+    "full_scheme_rows": 3150,
+    "per_scheme": {
+      "full_rbvp_each_access": 150,
+      "bearer_fixed": 1500,
+      "pop_fixed": 1500,
+      "adaptive_pop_dual": 3150,
+      "abl_no_context_binding": 1650,
+      "abl_no_pop": 1500,
+      "abl_fixed_ttl": 1500,
+      "abl_no_vc_rac_link": 1500,
+      "abl_no_state_sequence": 1650
+    },
+    "accepted_per_scheme": {
+      "abl_no_context_binding": 150,
+      "bearer_fixed": 300,
+      "abl_no_pop": 150,
+      "abl_no_state_sequence": 150,
+      "pop_fixed": 150,
+      "abl_no_vc_rac_link": 150
+    },
+    "hist_source_digests": {
+      "core.py": "0a62ce19eb9a3c599634a3ae5cdb574903c560e09e44b525732190d9610b7a29",
+      "access_control.py": "11b80296c802269e85bae68b05b6d9afccc24c4143cf34461654e0707bb89c16",
+      "anoncreds_system.py": "c967c6c333b3f1d6fafc406ba88b7e02484a2c7f06e709a1e3489517b5f70a3b",
+      "risk.py": "f0d680470e8637493ad499e35a6b674fee7f663505bee333379d289f60990dd7",
+      "variants.py": "64eeb34b4703216b87924ea355635baa7bf6ed5054e7be8d3eb696ce5c4540fd",
+      "experiments.py": "997bebc5f834bd1ed986874a81d7cb0547b0b20b8214cba34599897d5d809759",
+      "analyze.py": "3611b5fefa9468d45a3a73956fca7b0ef0597db14ff93496aaf1f33f17ebc155"
+    },
+    "local_n50_latency_gain_pct": 97.86703574607934,
+    "n50_endpoint_serialized_payload_gain_pct": 94.34965192113337
+  },
+  "P1": {
+    "counts": {
+      "warmup_success": 25,
+      "sample_success": 50
+    },
+    "formal": {
+      "rac_issuance": {
+        "n": 10,
+        "mean": 0.4666655,
+        "p95_nearest": 0.488347,
+        "max": 0.488347
+      },
+      "rac_request_generation": {
+        "n": 10,
+        "mean": 0.23242369999999998,
+        "p95_nearest": 0.265016,
+        "max": 0.265016
+      },
+      "rac_request_verification": {
+        "n": 10,
+        "mean": 0.892259,
+        "p95_nearest": 1.054341,
+        "max": 1.054341
+      },
+      "rbvp_generation": {
+        "n": 10,
+        "mean": 522.6266949,
+        "p95_nearest": 523.003337,
+        "max": 523.003337
+      },
+      "rbvp_verification": {
+        "n": 10,
+        "mean": 512.0844274,
+        "p95_nearest": 512.522484,
+        "max": 512.522484
+      }
+    }
+  },
+  "P2": {
+    "formal_counts": [
+      750,
+      1500,
+      1500
+    ],
+    "warmup_counts": [
+      125,
+      250,
+      250
+    ],
+    "unique_formal": 3450,
+    "risks_or_failures": 0,
+    "formal_session_reads": 25800,
+    "operations": {
+      "rac_issuance": {
+        "n": 150,
+        "mean": 0.42251612666666666,
+        "p95_nearest": 0.490421,
+        "max": 1.247043
+      },
+      "rac_request_generation": {
+        "n": 150,
+        "mean": 0.21203516666666666,
+        "p95_nearest": 0.272793,
+        "max": 0.597457
+      },
+      "rac_request_verification": {
+        "n": 150,
+        "mean": 0.8713508533333333,
+        "p95_nearest": 1.026601,
+        "max": 1.640502
+      },
+      "rbvp_generation": {
+        "n": 150,
+        "mean": 524.0638419,
+        "p95_nearest": 528.657312,
+        "max": 530.944604
+      },
+      "rbvp_verification": {
+        "n": 150,
+        "mean": 513.4299331,
+        "p95_nearest": 518.405396,
+        "max": 519.374647
+      }
+    }
+  },
+  "P3": {
+    "counts": {
+      "pilot": 4,
+      "warmup": 500,
+      "sample": 3000
+    },
+    "formal_reads": 51600,
+    "formal_rpc_count": 80400,
+    "formal_session_failures": 0,
+    "formal_renewals": 0,
+    "formal_handshakes": {
+      "warm_False": 1500,
+      "cold_True": 1500
+    },
+    "long_rpcs_ge_1s": 0,
+    "long_rpcs_endpoint_count": {},
+    "longest_sessions": [
+      {
+        "campaign_id": "2",
+        "phase": "sample",
+        "iteration": "14",
+        "connection_mode": "warm",
+        "scheme": "full_rbvp_each_access",
+        "access_count": "50",
+        "complete_session_ms": "35888.58331",
+        "first_auth_and_read_ms": "636.517074",
+        "protected_reads": "50",
+        "session_status": "success",
+        "error": "",
+        "failed_rpc_n": "0",
+        "subsequent_access_n": "49",
+        "subsequent_access_ms_json": "[643.997485,674.067885,684.507582,671.334781,682.252771,696.538857,726.384945,730.971419,732.501775,734.572423,715.212774,736.232685,777.550016,726.751109,722.129783,740.396423,722.709536,751.692835,774.853079,778.287102,720.462039,725.27279,714.097951,717.156015,716.429466,743.375674,714.352431,712.256043,716.524522,713.508662,722.756925,711.003037,739.284529,711.568699,711.652884,720.191581,738.725293,724.364282,707.856235,707.202815,713.266961,705.390592,709.319073,716.590449,726.234635,742.750127,697.521704,720.09336,709.657162]",
+        "client_rbvp_generations": "50",
+        "client_rbvp_submissions": "50",
+        "server_rbvp_verifications_acknowledged": "50",
+        "server_rac_issuances_acknowledged": "0",
+        "renewal_attempts": "0",
+        "renewals": "0",
+        "reauth_reasons_json": "[]",
+        "app_json_bytes_session": "1797420",
+        "app_json_bytes_all": "1797431",
+        "tls_handshakes_within_session": "0",
+        "tls_handshakes_before_session": "1",
+        "handshake_failed_n": "0",
+        "client_cpu_ms": "26361.399786",
+        "temp_c": "58.913",
+        "cpu0_frequency_khz": "1800000"
+      },
+      {
+        "campaign_id": "1",
+        "phase": "sample",
+        "iteration": "16",
+        "connection_mode": "cold",
+        "scheme": "full_rbvp_each_access",
+        "access_count": "50",
+        "complete_session_ms": "35829.816442",
+        "first_auth_and_read_ms": "709.959657",
+        "protected_reads": "50",
+        "session_status": "success",
+        "error": "",
+        "failed_rpc_n": "0",
+        "subsequent_access_n": "49",
+        "subsequent_access_ms_json": "[716.504586,731.435924,702.621599,731.471748,737.496103,735.477997,708.052445,715.391704,708.734616,716.471763,708.395999,711.944236,702.65655,713.355073,705.674342,703.561197,711.136845,705.003646,739.161304,704.637693,721.986908,713.838234,705.996338,721.570505,715.76351,702.251748,711.117352,723.878403,728.714819,708.527071,712.317958,712.672786,719.912821,709.807307,715.094668,723.465809,757.416946,709.458881,735.575111,705.850259,703.484727,722.519451,708.333623,707.993248,710.598547,718.151897,743.340164,711.418158,729.366905]",
+        "client_rbvp_generations": "50",
+        "client_rbvp_submissions": "50",
+        "server_rbvp_verifications_acknowledged": "50",
+        "server_rac_issuances_acknowledged": "0",
+        "renewal_attempts": "0",
+        "renewals": "0",
+        "reauth_reasons_json": "[]",
+        "app_json_bytes_session": "1797145",
+        "app_json_bytes_all": "1797145",
+        "tls_handshakes_within_session": "1",
+        "tls_handshakes_before_session": "0",
+        "handshake_failed_n": "0",
+        "client_cpu_ms": "26388.09323",
+        "temp_c": "56.478",
+        "cpu0_frequency_khz": "1800000"
+      },
+      {
+        "campaign_id": "1",
+        "phase": "sample",
+        "iteration": "18",
+        "connection_mode": "cold",
+        "scheme": "full_rbvp_each_access",
+        "access_count": "50",
+        "complete_session_ms": "35557.56513",
+        "first_auth_and_read_ms": "721.719114",
+        "protected_reads": "50",
+        "session_status": "success",
+        "error": "",
+        "failed_rpc_n": "0",
+        "subsequent_access_n": "49",
+        "subsequent_access_ms_json": "[708.262605,701.134555,710.705251,709.982363,702.501445,723.164051,702.541088,705.000273,711.394099,718.418292,734.067503,713.915871,739.869534,708.274994,704.400886,728.209563,705.225747,703.787734,705.333277,710.480852,701.20615,701.659977,715.796087,704.663602,707.656041,704.933908,721.159022,715.386909,706.209743,707.928618,705.225652,704.578135,767.033687,710.467239,710.735161,705.062065,703.079224,704.161344,695.432732,708.148924,710.884403,709.835851,708.302859,707.628139,717.325961,707.539208,713.996033,700.555638,712.343872]",
+        "client_rbvp_generations": "50",
+        "client_rbvp_submissions": "50",
+        "server_rbvp_verifications_acknowledged": "50",
+        "server_rac_issuances_acknowledged": "0",
+        "renewal_attempts": "0",
+        "renewals": "0",
+        "reauth_reasons_json": "[]",
+        "app_json_bytes_session": "1796963",
+        "app_json_bytes_all": "1796963",
+        "tls_handshakes_within_session": "1",
+        "tls_handshakes_before_session": "0",
+        "handshake_failed_n": "0",
+        "client_cpu_ms": "26325.491827",
+        "temp_c": "55.991",
+        "cpu0_frequency_khz": "1800000"
+      },
+      {
+        "campaign_id": "1",
+        "phase": "sample",
+        "iteration": "18",
+        "connection_mode": "warm",
+        "scheme": "full_rbvp_each_access",
+        "access_count": "50",
+        "complete_session_ms": "35469.989484",
+        "first_auth_and_read_ms": "709.087475",
+        "protected_reads": "50",
+        "session_status": "success",
+        "error": "",
+        "failed_rpc_n": "0",
+        "subsequent_access_n": "49",
+        "subsequent_access_ms_json": "[703.983263,708.42377,708.276564,716.350455,724.074182,735.350794,702.926325,705.33877,715.781295,702.538745,704.654914,711.06389,707.552724,702.926323,708.555137,731.291215,706.747327,707.641467,707.95211,705.774307,705.67234,711.585505,710.604583,700.578827,707.508781,706.324101,702.423678,710.638122,708.551114,711.148317,706.776008,705.656216,715.322782,707.43194,711.728558,706.858456,724.906987,709.989689,703.886429,717.322916,704.685307,703.504405,709.686344,701.02573,704.602426,702.468733,717.833837,709.850032,704.873524]",
+        "client_rbvp_generations": "50",
+        "client_rbvp_submissions": "50",
+        "server_rbvp_verifications_acknowledged": "50",
+        "server_rac_issuances_acknowledged": "0",
+        "renewal_attempts": "0",
+        "renewals": "0",
+        "reauth_reasons_json": "[]",
+        "app_json_bytes_session": "1797196",
+        "app_json_bytes_all": "1797207",
+        "tls_handshakes_within_session": "0",
+        "tls_handshakes_before_session": "1",
+        "handshake_failed_n": "0",
+        "client_cpu_ms": "26316.903327",
+        "temp_c": "57.452",
+        "cpu0_frequency_khz": "1800000"
+      }
+    ],
+    "longest_rpcs": [
+      {
+        "campaign_id": "1",
+        "phase": "sample",
+        "iteration": "26",
+        "connection_mode": "cold",
+        "scheme": "full_rbvp_each_access",
+        "access_count": "50",
+        "rpc_index": "48",
+        "within_session": "True",
+        "endpoint": "/auth",
+        "connection_index": "1",
+        "round_trip_ms": "336.484755",
+        "app_request_json_bytes": "35300",
+        "app_response_json_bytes": "232",
+        "effect": "allow",
+        "reason": "risk_accepted",
+        "status": "success",
+        "error": "",
+        "service_ms": "329.455",
+        "registry_http_ms": "",
+        "registry_apply_ms": "",
+        "server_rbvp_verify_ms": "324.1763",
+        "server_pdp_ms": "0.0653"
+      },
+      {
+        "campaign_id": "1",
+        "phase": "sample",
+        "iteration": "2",
+        "connection_mode": "warm",
+        "scheme": "full_rbvp_each_access",
+        "access_count": "20",
+        "rpc_index": "31",
+        "within_session": "True",
+        "endpoint": "/auth",
+        "connection_index": "1",
+        "round_trip_ms": "290.370878",
+        "app_request_json_bytes": "35373",
+        "app_response_json_bytes": "231",
+        "effect": "allow",
+        "reason": "risk_accepted",
+        "status": "success",
+        "error": "",
+        "service_ms": "272.6094",
+        "registry_http_ms": "",
+        "registry_apply_ms": "",
+        "server_rbvp_verify_ms": "268.575",
+        "server_pdp_ms": "0.027"
+      },
+      {
+        "campaign_id": "1",
+        "phase": "sample",
+        "iteration": "15",
+        "connection_mode": "warm",
+        "scheme": "full_rbvp_each_access",
+        "access_count": "50",
+        "rpc_index": "47",
+        "within_session": "True",
+        "endpoint": "/auth",
+        "connection_index": "1",
+        "round_trip_ms": "281.232947",
+        "app_request_json_bytes": "35353",
+        "app_response_json_bytes": "233",
+        "effect": "allow",
+        "reason": "risk_accepted",
+        "status": "success",
+        "error": "",
+        "service_ms": "274.2987",
+        "registry_http_ms": "",
+        "registry_apply_ms": "",
+        "server_rbvp_verify_ms": "269.5282",
+        "server_pdp_ms": "0.0347"
+      },
+      {
+        "campaign_id": "1",
+        "phase": "sample",
+        "iteration": "26",
+        "connection_mode": "cold",
+        "scheme": "full_rbvp_each_access",
+        "access_count": "50",
+        "rpc_index": "56",
+        "within_session": "True",
+        "endpoint": "/auth",
+        "connection_index": "1",
+        "round_trip_ms": "275.3853",
+        "app_request_json_bytes": "35365",
+        "app_response_json_bytes": "233",
+        "effect": "allow",
+        "reason": "risk_accepted",
+        "status": "success",
+        "error": "",
+        "service_ms": "268.5815",
+        "registry_http_ms": "",
+        "registry_apply_ms": "",
+        "server_rbvp_verify_ms": "263.8936",
+        "server_pdp_ms": "0.0281"
+      }
+    ],
+    "longest_adaptive_success": {
+      "campaign_id": "4",
+      "phase": "sample",
+      "iteration": "3",
+      "connection_mode": "cold",
+      "scheme": "adaptive_pop_dual",
+      "access_count": "20",
+      "complete_session_ms": "7558.401054",
+      "first_auth_and_read_ms": "7457.575396",
+      "protected_reads": "20",
+      "session_status": "success",
+      "error": "",
+      "failed_rpc_n": "0",
+      "subsequent_access_n": "19",
+      "subsequent_access_ms_json": "[14.408536,4.988807,5.25151,5.006196,8.535844,7.959773,5.671637,5.546675,8.453141,4.617216,4.522161,5.351158,3.594018,2.559654,3.140872,2.94617,2.498894,2.951725,2.588894]",
+      "client_rbvp_generations": "1",
+      "client_rbvp_submissions": "1",
+      "server_rbvp_verifications_acknowledged": "1",
+      "server_rac_issuances_acknowledged": "1",
+      "renewal_attempts": "0",
+      "renewals": "0",
+      "reauth_reasons_json": "[]",
+      "app_json_bytes_session": "64242",
+      "app_json_bytes_all": "64242",
+      "tls_handshakes_within_session": "1",
+      "tls_handshakes_before_session": "0",
+      "handshake_failed_n": "0",
+      "client_cpu_ms": "599.35129",
+      "temp_c": "59.887",
+      "cpu0_frequency_khz": "1800000"
+    },
+    "longest_adaptive_first_auth_rpcs": [
+      {
+        "campaign_id": "4",
+        "phase": "sample",
+        "iteration": "3",
+        "connection_mode": "cold",
+        "scheme": "adaptive_pop_dual",
+        "access_count": "20",
+        "rpc_index": "1",
+        "within_session": "True",
+        "endpoint": "/challenge",
+        "connection_index": "1",
+        "round_trip_ms": "2.8088",
+        "app_request_json_bytes": "30",
+        "app_response_json_bytes": "333",
+        "effect": "",
+        "reason": "",
+        "status": "success",
+        "error": "",
+        "service_ms": "0.6862",
+        "registry_http_ms": "0.6341",
+        "registry_apply_ms": "0.0083",
+        "server_rbvp_verify_ms": "",
+        "server_pdp_ms": ""
+      },
+      {
+        "campaign_id": "4",
+        "phase": "sample",
+        "iteration": "3",
+        "connection_mode": "cold",
+        "scheme": "adaptive_pop_dual",
+        "access_count": "20",
+        "rpc_index": "2",
+        "within_session": "True",
+        "endpoint": "/auth",
+        "connection_index": "1",
+        "round_trip_ms": "100.325903",
+        "app_request_json_bytes": "35325",
+        "app_response_json_bytes": "1015",
+        "effect": "allow",
+        "reason": "risk_accepted",
+        "status": "success",
+        "error": "",
+        "service_ms": "98.089",
+        "registry_http_ms": "",
+        "registry_apply_ms": "",
+        "server_rbvp_verify_ms": "95.5438",
+        "server_pdp_ms": "0.1135"
+      }
+    ],
+    "longest_adaptive_handshake": [
+      {
+        "campaign_id": "4",
+        "phase": "sample",
+        "iteration": "3",
+        "connection_mode": "cold",
+        "scheme": "adaptive_pop_dual",
+        "access_count": "20",
+        "connection_index": "1",
+        "within_session": "True",
+        "local_ip": "192.0.2.10",
+        "remote_ip": "192.0.2.20",
+        "tcp_connect_ms": "0.695811",
+        "tls_handshake_ms": "7.093333",
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "tls_session_reused": "False",
+        "status": "success",
+        "error": ""
+      }
+    ]
+  },
+  "P4": {
+    "counts": {
+      "pilot": 30,
+      "formal": 276
+    },
+    "formal_probes": 12654,
+    "reasons": {
+      "stale_revocation_registry_version": 120,
+      "rac_suspended": 120,
+      "stale_registry_cache": 30,
+      "rac_expired": 6
+    },
+    "bound_classification": {
+      "eq30_finite_delivery_measurement_interval_overlaps_bound": 240,
+      "freshness_nominal_measurement_interval_overlaps_bound": 28,
+      "ttl_fallback_measurement_interval_overlaps_bound": 6,
+      "freshness_nominal_clearly_exceeds_bound": 2
+    },
+    "B3_only_nominal_excess_ms": {
+      "round2-026": 1.2197000000001026,
+      "round2-079": 0.7583999999997104
+    },
+    "mean_cutover_ms": {
+      "A1": 1.241315,
+      "A2-100": 101.92054833333333,
+      "A2-1000": 1001.9413416666666,
+      "A2-500": 501.897565,
+      "A3": 44641.4372,
+      "B1": 432.09625,
+      "B2-100": 420.04636,
+      "B2-1000": 1024.8036633333334,
+      "B2-500": 524.4534966666666,
+      "B3": 2920.1772633333335
+    }
+  },
+  "P5": {
+    "run_counts": {
+      "pilot_first_attempt": 3,
+      "formal": 21,
+      "pilot": 5
+    },
+    "formal_events": 96,
+    "formal_fixed_demands": 16800,
+    "fixed_demands_not_sent": 1102,
+    "formal_cryptographic_reauth_failures_legal_freq": 0,
+    "old_rac_collateral": {
+      "10": {
+        "eligible": 27,
+        "observed": 27,
+        "recovered": 27
+      },
+      "50": {
+        "eligible": 147,
+        "observed": 147,
+        "recovered": 147
+      },
+      "100": {
+        "eligible": 297,
+        "observed": 297,
+        "recovered": 297
+      }
+    },
+    "freq_pct": {
+      "0/0": 98.30952380952381,
+      "1/0": 94.16666666666667,
+      "6/0": 81.5,
+      "6/750": 76.21428571428571
+    }
+  }
+}

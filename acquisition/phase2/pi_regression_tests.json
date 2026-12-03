@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "tests": [
+    {
+      "test": "reject_mismatched_context",
+      "expected": [
+        false,
+        "context_mismatch"
+      ],
+      "actual": [
+        false,
+        "context_mismatch"
+      ],
+      "passed": true
+    },
+    {
+      "test": "reject_wrong_pop",
+      "expected": [
+        "deny",
+        "holder_pop_invalid"
+      ],
+      "actual": [
+        "deny",
+        "holder_pop_invalid"
+      ],
+      "passed": true
+    },
+    {
+      "test": "replay_positive_control",
+      "expected": [
+        "permit",
+        "ok"
+      ],
+      "actual": [
+        "permit",
+        "ok"
+      ],
+      "passed": true
+    },
+    {
+      "test": "reject_repeated_request",
+      "expected": [
+        "deny",
+        "request_replay"
+      ],
+      "actual": [
+        "deny",
+        "request_replay"
+      ],
+      "passed": true
+    },
+    {
+      "test": "require_reauth_after_real_expiry",
+      "expected": [
+        "reauth",
+        "rac_expired"
+      ],
+      "actual": [
+        "reauth",
+        "rac_expired"
+      ],
+      "passed": true
+    },
+    {
+      "test": "require_reauth_on_new_registry_version",
+      "expected": [
+        "reauth",
+        "stale_revocation_registry_version"
+      ],
+      "actual": [
+        "reauth",
+        "stale_revocation_registry_version"
+      ],
+      "passed": true
+    }
+  ],
+  "timestamp_utc": "2026-12-02T05:30:49.128048+00:00"
+}

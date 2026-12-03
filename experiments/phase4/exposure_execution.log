@@ -1,0 +1,630 @@
+
+----- pilot/registry.log -----
+Mutual TLS ready on 127.0.0.1:19444
+
+----- pilot/gateway.log -----
+Mutual TLS ready on 192.0.2.20:19443
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+
+----- pilot/ssh.log -----
+
+----- round1/registry.log -----
+Mutual TLS ready on 127.0.0.1:19444
+
+----- round1/gateway.log -----
+Mutual TLS ready on 192.0.2.20:19443
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+
+----- round1/ssh.log -----
+
+----- round2/registry.log -----
+Mutual TLS ready on 127.0.0.1:19444
+
+----- round2/gateway.log -----
+Mutual TLS ready on 192.0.2.20:19443
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+
+----- round2/ssh.log -----
+
+----- round3/registry.log -----
+Mutual TLS ready on 127.0.0.1:19444
+
+----- round3/gateway.log -----
+Mutual TLS ready on 192.0.2.20:19443
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+Registry refresh failed: /snapshot HTTP 503: p4_controlled_snapshot_unavailable
+
+----- round3/ssh.log -----
+
+----- Windows coordinator stdout -----
+Preflight: Raspberry Pi free 149.5 MiB; verified P3 and original source pins
+pilot-001 A1 passed=True reason=rac_suspended probes=2 
+pilot-002 A2-100 passed=True reason=rac_suspended probes=12 
+pilot-003 B2-100 passed=True reason=stale_revocation_registry_version probes=11 
+pilot-004 A3 passed=True reason=rac_expired probes=92 
+pilot-005 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+pilot-006 A2-1000 passed=True reason=rac_suspended probes=86 
+pilot-007 A3 passed=True reason=rac_expired probes=90 
+pilot-008 B2-1000 passed=True reason=stale_revocation_registry_version probes=52 
+pilot-009 A2-1000 passed=True reason=rac_suspended probes=86 
+pilot-010 B2-500 passed=True reason=stale_revocation_registry_version probes=27 
+pilot-011 B3 passed=True reason=stale_registry_cache probes=82 
+pilot-012 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+pilot-013 A2-100 passed=True reason=rac_suspended probes=13 
+pilot-014 A2-100 passed=True reason=rac_suspended probes=12 
+pilot-015 B2-100 passed=True reason=stale_revocation_registry_version probes=24 
+pilot-016 A1 passed=True reason=rac_suspended probes=4 
+pilot-017 B1 passed=True reason=stale_revocation_registry_version probes=48 
+pilot-018 A3 passed=True reason=rac_expired probes=91 
+pilot-019 A2-500 passed=True reason=rac_suspended probes=53 
+pilot-020 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+pilot-021 A2-500 passed=True reason=rac_suspended probes=54 
+pilot-022 B2-1000 passed=True reason=stale_revocation_registry_version probes=54 
+pilot-023 A2-1000 passed=True reason=rac_suspended probes=86 
+pilot-024 B1 passed=True reason=stale_revocation_registry_version probes=46 
+pilot-025 B3 passed=True reason=stale_registry_cache probes=82 
+pilot-026 A1 passed=True reason=rac_suspended probes=3 
+pilot-027 B2-100 passed=True reason=stale_revocation_registry_version probes=38 
+pilot-028 A2-500 passed=True reason=rac_suspended probes=54 
+pilot-029 B1 passed=True reason=stale_revocation_registry_version probes=48 
+pilot-030 B3 passed=True reason=stale_registry_cache probes=86 
+round1-001 B2-100 passed=True reason=stale_revocation_registry_version probes=39 
+round1-002 A2-100 passed=True reason=rac_suspended probes=13 
+round1-003 A2-1000 passed=True reason=rac_suspended probes=85 
+round1-004 B3 passed=True reason=stale_registry_cache probes=83 
+round1-005 A2-100 passed=True reason=rac_suspended probes=13 
+round1-006 B1 passed=True reason=stale_revocation_registry_version probes=39 
+round1-007 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round1-008 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round1-009 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round1-010 A2-500 passed=True reason=rac_suspended probes=54 
+round1-011 B2-1000 passed=True reason=stale_revocation_registry_version probes=54 
+round1-012 B1 passed=True reason=stale_revocation_registry_version probes=50 
+round1-013 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round1-014 A2-1000 passed=True reason=rac_suspended probes=86 
+round1-015 B2-100 passed=True reason=stale_revocation_registry_version probes=39 
+round1-016 A2-500 passed=True reason=rac_suspended probes=54 
+round1-017 B1 passed=True reason=stale_revocation_registry_version probes=49 
+round1-018 A2-500 passed=True reason=rac_suspended probes=54 
+round1-019 A1 passed=True reason=rac_suspended probes=2 
+round1-020 A2-100 passed=True reason=rac_suspended probes=12 
+round1-021 A3 passed=True reason=rac_expired probes=90 
+round1-022 B3 passed=True reason=stale_registry_cache probes=82 
+round1-023 A1 passed=True reason=rac_suspended probes=2 
+round1-024 A1 passed=True reason=rac_suspended probes=2 
+round1-025 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round1-026 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round1-027 B3 passed=True reason=stale_registry_cache probes=82 
+round1-028 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round1-029 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round1-030 A2-100 passed=True reason=rac_suspended probes=13 
+round1-031 B2-1000 passed=True reason=stale_revocation_registry_version probes=54 
+round1-032 B1 passed=True reason=stale_revocation_registry_version probes=51 
+round1-033 B3 passed=True reason=stale_registry_cache probes=86 
+round1-034 A2-100 passed=True reason=rac_suspended probes=15 
+round1-035 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round1-036 A2-100 passed=True reason=rac_suspended probes=15 
+round1-037 B1 passed=True reason=stale_revocation_registry_version probes=38 
+round1-038 A2-100 passed=True reason=rac_suspended probes=13 
+round1-039 B2-100 passed=True reason=stale_revocation_registry_version probes=33 
+round1-040 A2-500 passed=True reason=rac_suspended probes=53 
+round1-041 B1 passed=True reason=stale_revocation_registry_version probes=48 
+round1-042 B1 passed=True reason=stale_revocation_registry_version probes=50 
+round1-043 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round1-044 B2-100 passed=True reason=stale_revocation_registry_version probes=42 
+round1-045 A2-500 passed=True reason=rac_suspended probes=54 
+round1-046 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round1-047 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round1-048 B3 passed=True reason=stale_registry_cache probes=86 
+round1-049 B3 passed=True reason=stale_registry_cache probes=85 
+round1-050 A1 passed=True reason=rac_suspended probes=3 
+round1-051 A1 passed=True reason=rac_suspended probes=2 
+round1-052 A2-500 passed=True reason=rac_suspended probes=52 
+round1-053 A2-1000 passed=True reason=rac_suspended probes=85 
+round1-054 A1 passed=True reason=rac_suspended probes=2 
+round1-055 B2-100 passed=True reason=stale_revocation_registry_version probes=25 
+round1-056 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round1-057 B3 passed=True reason=stale_registry_cache probes=86 
+round1-058 A1 passed=True reason=rac_suspended probes=5 
+round1-059 B3 passed=True reason=stale_registry_cache probes=83 
+round1-060 A2-1000 passed=True reason=rac_suspended probes=86 
+round1-061 A2-500 passed=True reason=rac_suspended probes=52 
+round1-062 B2-500 passed=True reason=stale_revocation_registry_version probes=29 
+round1-063 B1 passed=True reason=stale_revocation_registry_version probes=47 
+round1-064 A2-1000 passed=True reason=rac_suspended probes=87 
+round1-065 B2-1000 passed=True reason=stale_revocation_registry_version probes=54 
+round1-066 A2-500 passed=True reason=rac_suspended probes=54 
+round1-067 A3 passed=True reason=rac_expired probes=91 
+round1-068 A2-100 passed=True reason=rac_suspended probes=15 
+round1-069 B2-1000 passed=True reason=stale_revocation_registry_version probes=55 
+round1-070 A2-100 passed=True reason=rac_suspended probes=13 
+round1-071 A2-500 passed=True reason=rac_suspended probes=52 
+round1-072 B2-100 passed=True reason=stale_revocation_registry_version probes=34 
+round1-073 A2-100 passed=True reason=rac_suspended probes=13 
+round1-074 A1 passed=True reason=rac_suspended probes=2 
+round1-075 B2-100 passed=True reason=stale_revocation_registry_version probes=30 
+round1-076 A2-1000 passed=True reason=rac_suspended probes=87 
+round1-077 B1 passed=True reason=stale_revocation_registry_version probes=48 
+round1-078 A2-1000 passed=True reason=rac_suspended probes=87 
+round1-079 A2-1000 passed=True reason=rac_suspended probes=85 
+round1-080 B3 passed=True reason=stale_registry_cache probes=81 
+round1-081 A2-1000 passed=True reason=rac_suspended probes=88 
+round1-082 A2-1000 passed=True reason=rac_suspended probes=85 
+round1-083 A2-500 passed=True reason=rac_suspended probes=52 
+round1-084 B2-100 passed=True reason=stale_revocation_registry_version probes=41 
+round1-085 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round1-086 A1 passed=True reason=rac_suspended probes=3 
+round1-087 B2-100 passed=True reason=stale_revocation_registry_version probes=36 
+round1-088 B3 passed=True reason=stale_registry_cache probes=82 
+round1-089 B2-100 passed=True reason=stale_revocation_registry_version probes=41 
+round1-090 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round1-091 B1 passed=True reason=stale_revocation_registry_version probes=49 
+round1-092 A1 passed=True reason=rac_suspended probes=3 
+round2-001 A2-1000 passed=True reason=rac_suspended probes=85 
+round2-002 B3 passed=True reason=stale_registry_cache probes=82 
+round2-003 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round2-004 A1 passed=True reason=rac_suspended probes=5 
+round2-005 B2-1000 passed=True reason=stale_revocation_registry_version probes=54 
+round2-006 B2-100 passed=True reason=stale_revocation_registry_version probes=42 
+round2-007 A2-500 passed=True reason=rac_suspended probes=54 
+round2-008 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round2-009 A2-100 passed=True reason=rac_suspended probes=15 
+round2-010 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round2-011 B1 passed=True reason=stale_revocation_registry_version probes=52 
+round2-012 A2-500 passed=True reason=rac_suspended probes=55 
+round2-013 A2-1000 passed=True reason=rac_suspended probes=85 
+round2-014 A3 passed=True reason=rac_expired probes=91 
+round2-015 A2-500 passed=True reason=rac_suspended probes=53 
+round2-016 A3 passed=True reason=rac_expired probes=90 
+round2-017 B3 passed=True reason=stale_registry_cache probes=80 
+round2-018 B2-100 passed=True reason=stale_revocation_registry_version probes=38 
+round2-019 A2-100 passed=True reason=rac_suspended probes=13 
+round2-020 B3 passed=True reason=stale_registry_cache probes=84 
+round2-021 A2-500 passed=True reason=rac_suspended probes=53 
+round2-022 A2-500 passed=True reason=rac_suspended probes=52 
+round2-023 B2-1000 passed=True reason=stale_revocation_registry_version probes=54 
+round2-024 A2-500 passed=True reason=rac_suspended probes=53 
+round2-025 A2-1000 passed=True reason=rac_suspended probes=85 
+round2-026 B3 passed=True reason=stale_registry_cache probes=86 
+round2-027 B1 passed=True reason=stale_revocation_registry_version probes=50 
+round2-028 A2-100 passed=True reason=rac_suspended probes=13 
+round2-029 B1 passed=True reason=stale_revocation_registry_version probes=39 
+round2-030 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round2-031 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round2-032 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round2-033 A2-500 passed=True reason=rac_suspended probes=54 
+round2-034 B3 passed=True reason=stale_registry_cache probes=86 
+round2-035 B1 passed=True reason=stale_revocation_registry_version probes=46 
+round2-036 A2-100 passed=True reason=rac_suspended probes=13 
+round2-037 B2-100 passed=True reason=stale_revocation_registry_version probes=36 
+round2-038 B2-100 passed=True reason=stale_revocation_registry_version probes=42 
+round2-039 B3 passed=True reason=stale_registry_cache probes=86 
+round2-040 B1 passed=True reason=stale_revocation_registry_version probes=43 
+round2-041 A2-1000 passed=True reason=rac_suspended probes=86 
+round2-042 A2-500 passed=True reason=rac_suspended probes=52 
+round2-043 B2-1000 passed=True reason=stale_revocation_registry_version probes=54 
+round2-044 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round2-045 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round2-046 B3 passed=True reason=stale_registry_cache probes=85 
+round2-047 A1 passed=True reason=rac_suspended probes=4 
+round2-048 B1 passed=True reason=stale_revocation_registry_version probes=45 
+round2-049 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round2-050 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round2-051 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round2-052 B1 passed=True reason=stale_revocation_registry_version probes=50 
+round2-053 A2-1000 passed=True reason=rac_suspended probes=86 
+round2-054 B2-100 passed=True reason=stale_revocation_registry_version probes=43 
+round2-055 A2-100 passed=True reason=rac_suspended probes=14 
+round2-056 A2-1000 passed=True reason=rac_suspended probes=85 
+round2-057 B2-100 passed=True reason=stale_revocation_registry_version probes=28 
+round2-058 B2-100 passed=True reason=stale_revocation_registry_version probes=43 
+round2-059 A2-1000 passed=True reason=rac_suspended probes=86 
+round2-060 B3 passed=True reason=stale_registry_cache probes=85 
+round2-061 A1 passed=True reason=rac_suspended probes=2 
+round2-062 A2-500 passed=True reason=rac_suspended probes=52 
+round2-063 A2-100 passed=True reason=rac_suspended probes=12 
+round2-064 A2-100 passed=True reason=rac_suspended probes=12 
+round2-065 A1 passed=True reason=rac_suspended probes=2 
+round2-066 A2-500 passed=True reason=rac_suspended probes=52 
+round2-067 A1 passed=True reason=rac_suspended probes=2 
+round2-068 A2-1000 passed=True reason=rac_suspended probes=85 
+round2-069 B1 passed=True reason=stale_revocation_registry_version probes=26 
+round2-070 B2-100 passed=True reason=stale_revocation_registry_version probes=44 
+round2-071 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round2-072 A2-1000 passed=True reason=rac_suspended probes=87 
+round2-073 B2-500 passed=True reason=stale_revocation_registry_version probes=29 
+round2-074 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round2-075 A2-100 passed=True reason=rac_suspended probes=13 
+round2-076 A1 passed=True reason=rac_suspended probes=2 
+round2-077 B2-100 passed=True reason=stale_revocation_registry_version probes=28 
+round2-078 A1 passed=True reason=rac_suspended probes=4 
+round2-079 B3 passed=True reason=stale_registry_cache probes=86 
+round2-080 A2-100 passed=True reason=rac_suspended probes=14 
+round2-081 A2-100 passed=True reason=rac_suspended probes=12 
+round2-082 A1 passed=True reason=rac_suspended probes=2 
+round2-083 B2-100 passed=True reason=stale_revocation_registry_version probes=19 
+round2-084 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round2-085 B3 passed=True reason=stale_registry_cache probes=82 
+round2-086 A1 passed=True reason=rac_suspended probes=2 
+round2-087 A1 passed=True reason=rac_suspended probes=2 
+round2-088 B2-1000 passed=True reason=stale_revocation_registry_version probes=54 
+round2-089 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round2-090 A2-1000 passed=True reason=rac_suspended probes=87 
+round2-091 B1 passed=True reason=stale_revocation_registry_version probes=47 
+round2-092 B1 passed=True reason=stale_revocation_registry_version probes=52 
+round3-001 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round3-002 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round3-003 A1 passed=True reason=rac_suspended probes=2 
+round3-004 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round3-005 A1 passed=True reason=rac_suspended probes=5 
+round3-006 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round3-007 A2-1000 passed=True reason=rac_suspended probes=87 
+round3-008 B2-100 passed=True reason=stale_revocation_registry_version probes=38 
+round3-009 A2-500 passed=True reason=rac_suspended probes=55 
+round3-010 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round3-011 A2-1000 passed=True reason=rac_suspended probes=86 
+round3-012 B3 passed=True reason=stale_registry_cache probes=82 
+round3-013 B2-100 passed=True reason=stale_revocation_registry_version probes=38 
+round3-014 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round3-015 A1 passed=True reason=rac_suspended probes=4 
+round3-016 A2-500 passed=True reason=rac_suspended probes=52 
+round3-017 A2-500 passed=True reason=rac_suspended probes=52 
+round3-018 A2-1000 passed=True reason=rac_suspended probes=85 
+round3-019 A1 passed=True reason=rac_suspended probes=2 
+round3-020 A2-100 passed=True reason=rac_suspended probes=12 
+round3-021 A2-100 passed=True reason=rac_suspended probes=12 
+round3-022 A2-500 passed=True reason=rac_suspended probes=52 
+round3-023 A2-100 passed=True reason=rac_suspended probes=12 
+round3-024 B3 passed=True reason=stale_registry_cache probes=80 
+round3-025 B2-500 passed=True reason=stale_revocation_registry_version probes=29 
+round3-026 A2-1000 passed=True reason=rac_suspended probes=87 
+round3-027 A2-1000 passed=True reason=rac_suspended probes=85 
+round3-028 B2-100 passed=True reason=stale_revocation_registry_version probes=36 
+round3-029 A2-100 passed=True reason=rac_suspended probes=13 
+round3-030 A2-100 passed=True reason=rac_suspended probes=12 
+round3-031 A2-100 passed=True reason=rac_suspended probes=12 
+round3-032 B2-1000 passed=True reason=stale_revocation_registry_version probes=54 
+round3-033 A2-500 passed=True reason=rac_suspended probes=54 
+round3-034 B2-100 passed=True reason=stale_revocation_registry_version probes=39 
+round3-035 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round3-036 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round3-037 A2-1000 passed=True reason=rac_suspended probes=88 
+round3-038 B1 passed=True reason=stale_revocation_registry_version probes=47 
+round3-039 B2-100 passed=True reason=stale_revocation_registry_version probes=42 
+round3-040 B1 passed=True reason=stale_revocation_registry_version probes=51 
+round3-041 B2-100 passed=True reason=stale_revocation_registry_version probes=42 
+round3-042 A2-500 passed=True reason=rac_suspended probes=53 
+round3-043 B2-1000 passed=True reason=stale_revocation_registry_version probes=54 
+round3-044 B1 passed=True reason=stale_revocation_registry_version probes=49 
+round3-045 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round3-046 B3 passed=True reason=stale_registry_cache probes=82 
+round3-047 A2-100 passed=True reason=rac_suspended probes=14 
+round3-048 B2-500 passed=True reason=stale_revocation_registry_version probes=29 
+round3-049 B1 passed=True reason=stale_revocation_registry_version probes=49 
+round3-050 B1 passed=True reason=stale_revocation_registry_version probes=53 
+round3-051 A2-1000 passed=True reason=rac_suspended probes=86 
+round3-052 B2-100 passed=True reason=stale_revocation_registry_version probes=42 
+round3-053 A2-1000 passed=True reason=rac_suspended probes=86 
+round3-054 B2-100 passed=True reason=stale_revocation_registry_version probes=43 
+round3-055 A1 passed=True reason=rac_suspended probes=2 
+round3-056 A2-500 passed=True reason=rac_suspended probes=52 
+round3-057 B1 passed=True reason=stale_revocation_registry_version probes=46 
+round3-058 A1 passed=True reason=rac_suspended probes=2 
+round3-059 B3 passed=True reason=stale_registry_cache probes=82 
+round3-060 A2-100 passed=True reason=rac_suspended probes=15 
+round3-061 B1 passed=True reason=stale_revocation_registry_version probes=32 
+round3-062 A2-500 passed=True reason=rac_suspended probes=54 
+round3-063 A1 passed=True reason=rac_suspended probes=2 
+round3-064 A2-1000 passed=True reason=rac_suspended probes=85 
+round3-065 A2-1000 passed=True reason=rac_suspended probes=85 
+round3-066 A2-500 passed=True reason=rac_suspended probes=52 
+round3-067 A2-100 passed=True reason=rac_suspended probes=12 
+round3-068 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round3-069 A2-500 passed=True reason=rac_suspended probes=54 
+round3-070 B3 passed=True reason=stale_registry_cache probes=86 
+round3-071 B1 passed=True reason=stale_revocation_registry_version probes=42 
+round3-072 A1 passed=True reason=rac_suspended probes=3 
+round3-073 B3 passed=True reason=stale_registry_cache probes=85 
+round3-074 B3 passed=True reason=stale_registry_cache probes=84 
+round3-075 B1 passed=True reason=stale_revocation_registry_version probes=49 
+round3-076 B2-100 passed=True reason=stale_revocation_registry_version probes=43 
+round3-077 B3 passed=True reason=stale_registry_cache probes=86 
+round3-078 A2-100 passed=True reason=rac_suspended probes=14 
+round3-079 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round3-080 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round3-081 A3 passed=True reason=rac_expired probes=91 
+round3-082 B3 passed=True reason=stale_registry_cache probes=80 
+round3-083 B2-500 passed=True reason=stale_revocation_registry_version probes=29 
+round3-084 B2-100 passed=True reason=stale_revocation_registry_version probes=42 
+round3-085 B2-500 passed=True reason=stale_revocation_registry_version probes=28 
+round3-086 B2-1000 passed=True reason=stale_revocation_registry_version probes=53 
+round3-087 A1 passed=True reason=rac_suspended probes=5 
+round3-088 A1 passed=True reason=rac_suspended probes=2 
+round3-089 B2-500 passed=True reason=stale_revocation_registry_version probes=29 
+round3-090 B3 passed=True reason=stale_registry_cache probes=86 
+round3-091 B1 passed=True reason=stale_revocation_registry_version probes=41 
+round3-092 A3 passed=True reason=rac_expired probes=92 
+
+----- Windows coordinator stderr -----

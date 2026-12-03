@@ -1,0 +1,7 @@
+{
+  "run": "pilot_A_100",
+  "valid": true,
+  "ready": 100,
+  "restored": 99,
+  "old_accepted": 0
+}

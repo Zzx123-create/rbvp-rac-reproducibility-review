@@ -1,0 +1,10 @@
+{
+  "gateway": "192.0.2.20:19443",
+  "expected_client_ipv4": "192.0.2.10",
+  "holder": "holder.json",
+  "tls": "tls",
+  "public": "public",
+  "original_manifest_sha256": "b0f679ab73691eb062ded5bee65af4a0456da479fdd129452f8fbdfd1814e22a",
+  "seed": 20260712,
+  "require_pi": true
+}

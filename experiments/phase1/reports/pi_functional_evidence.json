@@ -1,0 +1,128 @@
+{
+  "status": "passed",
+  "machine": "aarch64",
+  "platform": "linux",
+  "scheme": "adaptive_pop_dual",
+  "warmups": 5,
+  "samples": 10,
+  "proofs": {
+    "subproof_count": 3,
+    "non_revocation_subproofs": [
+      true,
+      true,
+      true
+    ],
+    "all_expected_registries_and_current_timestamp": true,
+    "bind_proof_context": true
+  },
+  "session_requests": [
+    {
+      "sequence": 1,
+      "effect": "permit",
+      "reason": "ok"
+    },
+    {
+      "sequence": 2,
+      "effect": "permit",
+      "reason": "ok"
+    },
+    {
+      "sequence": 3,
+      "effect": "permit",
+      "reason": "ok"
+    },
+    {
+      "sequence": 4,
+      "effect": "permit",
+      "reason": "ok"
+    },
+    {
+      "sequence": 5,
+      "effect": "permit",
+      "reason": "ok"
+    },
+    {
+      "sequence": 6,
+      "effect": "permit",
+      "reason": "ok"
+    },
+    {
+      "sequence": 7,
+      "effect": "permit",
+      "reason": "ok"
+    },
+    {
+      "sequence": 8,
+      "effect": "permit",
+      "reason": "ok"
+    },
+    {
+      "sequence": 9,
+      "effect": "permit",
+      "reason": "ok"
+    },
+    {
+      "sequence": 10,
+      "effect": "permit",
+      "reason": "ok"
+    }
+  ],
+  "errors": [],
+  "completed": {
+    "risk_and_ttl": true,
+    "three_vcs_issued": true,
+    "link_secret_generated": true,
+    "three_witness_states": true,
+    "rbvp_generated": true,
+    "rbvp_verified": true,
+    "non_revocation_verified": true,
+    "context_bound_positive_path": true,
+    "holder_ed25519_verified_by_verifier": true,
+    "pdp_decision": true,
+    "rac_issued": true,
+    "pdp_signature_verified": true,
+    "rac_request_generated": true,
+    "pep_checks_passed": true,
+    "pop_verified_by_pep": true,
+    "ten_consecutive_accesses": true
+  },
+  "config_sha256": "8c194589bf2c786a9028d54e27ef0b208320ab3453a256d4434cc4942e172147",
+  "original_manifest_sha256": "6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2",
+  "attrs_per_vc": 8,
+  "registry_capacity": 1000,
+  "risk": {
+    "fixture_kind": "explicit normalized features for original scorer, no trace replay",
+    "input_bp": {
+      "vulnerability": 500,
+      "firmware_gap": 500,
+      "failure_rate": 1200,
+      "request_frequency": 1600,
+      "behavior_drift": 1000,
+      "network_risk": 900,
+      "resource_sensitivity": 6000
+    },
+    "weights_bp": {
+      "vulnerability": 250,
+      "firmware_gap": 250,
+      "failure_rate": 1800,
+      "request_frequency": 1800,
+      "behavior_drift": 1900,
+      "network_risk": 3500,
+      "resource_sensitivity": 500
+    },
+    "alpha": 0.6,
+    "thresholds_bp": [
+      3000,
+      6000,
+      8000
+    ],
+    "raw_bp": 1334,
+    "smoothed_bp": 800,
+    "ttl_s": 52,
+    "ttl_min_s": 5,
+    "ttl_max_s": 60,
+    "beta": 2
+  },
+  "bootstrap_wall_ms": 80084.535367,
+  "process_peak_rss_kib": 36932
+}

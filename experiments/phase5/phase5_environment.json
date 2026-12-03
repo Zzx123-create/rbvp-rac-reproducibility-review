@@ -1,0 +1,1112 @@
+{
+  "pi_free_bytes": 149483520,
+  "pi_preflight": "149483520\ndrwx------ 7 along along  4096 Dec  2 19:43 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc\n-rw------- 1 along along 21953 Dec  2 19:41 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc/holder.json\ndrwx------ 2 along along  4096 Dec  2 19:42 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc/tls\n6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2  /home/lab/RBVP_RAC/phase1_20261202_7zj3k2/ORIGINAL.sha256\naarch64\nPython 3.11.2\n",
+  "pi_p3": "/home/lab/RBVP_RAC/phase3_20261202_TTiZUc",
+  "pi_p4": "/home/lab/RBVP_RAC/phase4_OyLoPx",
+  "windows": {
+    "node": "lab",
+    "os": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "board_model": "",
+    "python": "3.12.14",
+    "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+    "cpus": 16,
+    "memory_bytes": 29734412288,
+    "process_cpu_s": 0.328125,
+    "process_rss_bytes": 34332672,
+    "packages": {
+      "anoncreds": "0.2.3",
+      "cryptography": "46.0.3",
+      "psutil": "7.1.3",
+      "scikit-learn": "1.7.2"
+    }
+  },
+  "p4_pins": {
+    "phase4.py": "c3a4451d4828277589a14fe019bf50ea4c615eb1147dd738168ce1b0815a1ab0",
+    "exposure_holder.py": "2af3705a2eca7390e2df1d4109dc3402b49f3bafc4e8e31f76d9d0a048710aa3",
+    "exposure_services.py": "76467839e3550254347f70f7513bfabb644eed5f51f64dfdade072e72ed4690f",
+    "run_exposure.py": "6c9146ac1a648a1eff550b626274fdfba375567b6320fbe7532bf1ae0ac1af73"
+  },
+  "v4_1_0_original_manifest_sha256": "6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2",
+  "pi_ip": "192.0.2.10",
+  "gateway": "192.0.2.20:19443",
+  "registry": "127.0.0.1:19444",
+  "physical_pi_count": 1,
+  "pi_worker_environments": [
+    {
+      "kind": "worker_ready",
+      "pi_ns": 534668957446564,
+      "utc_ns": 1796241284062300024,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.660295647,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1986777088,
+      "windows_received_mono_ns": 390846876928600,
+      "run_id": "first_attempt_pilot_A_10",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 534782235581459,
+      "utc_ns": 1796241397340436420,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.672559571,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1981370368,
+      "windows_received_mono_ns": 390960154547700,
+      "run_id": "first_attempt_pilot_A_100",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 534705062623967,
+      "utc_ns": 1796241320167477094,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.644283479,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1984688128,
+      "windows_received_mono_ns": 390882982900700,
+      "run_id": "first_attempt_pilot_A_50",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535424867192712,
+      "utc_ns": 1796242039972046395,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.582497977,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1966010368,
+      "windows_received_mono_ns": 391602781375700,
+      "run_id": "A_1_10",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535358720160722,
+      "utc_ns": 1796241973825014034,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.583583295,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1967116288,
+      "windows_received_mono_ns": 391536634759400,
+      "run_id": "A_1_100",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535282213451812,
+      "utc_ns": 1796241897318306439,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.582970199,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1970434048,
+      "windows_received_mono_ns": 391460128684400,
+      "run_id": "A_1_50",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535544662759064,
+      "utc_ns": 1796242159767612895,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.582658315,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1961586688,
+      "windows_received_mono_ns": 391722576042300,
+      "run_id": "A_2_10",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535481104293207,
+      "utc_ns": 1796242096209147372,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.581526626,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1962692608,
+      "windows_received_mono_ns": 391659018363600,
+      "run_id": "A_2_100",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535579016808005,
+      "utc_ns": 1796242194121662318,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.583112664,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1959497728,
+      "windows_received_mono_ns": 391756929673700,
+      "run_id": "A_2_50",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535625817931687,
+      "utc_ns": 1796242240922784759,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.586943773,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1958391808,
+      "windows_received_mono_ns": 391803730718200,
+      "run_id": "A_3_10",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535730769236262,
+      "utc_ns": 1796242345874089334,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.584206958,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1952985088,
+      "windows_received_mono_ns": 391908681769000,
+      "run_id": "A_3_100",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535659834957667,
+      "utc_ns": 1796242274939810776,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.588476664,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1956302848,
+      "windows_received_mono_ns": 391837747277800,
+      "run_id": "A_3_50",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 536127406780009,
+      "utc_ns": 1796242742511633617,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.583614053,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1949200384,
+      "windows_received_mono_ns": 392305316103600,
+      "run_id": "B_1_0",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535960300165723,
+      "utc_ns": 1796242575405018795,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.586039609,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1950330880,
+      "windows_received_mono_ns": 392138210807200,
+      "run_id": "B_1_1",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 536297651129983,
+      "utc_ns": 1796242912755982888,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.582139219,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1947750400,
+      "windows_received_mono_ns": 392475559274900,
+      "run_id": "B_1_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 536458186012566,
+      "utc_ns": 1796243073290867342,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.58585748,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1946619904,
+      "windows_received_mono_ns": 392636093234400,
+      "run_id": "B_2_0",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 536617413530832,
+      "utc_ns": 1796243232518384514,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.582252428,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1945415680,
+      "windows_received_mono_ns": 392795319639700,
+      "run_id": "B_2_1",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 536782686956735,
+      "utc_ns": 1796243397791810066,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.58097759,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1943965696,
+      "windows_received_mono_ns": 392960591781500,
+      "run_id": "B_2_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 537106331407158,
+      "utc_ns": 1796243721436259933,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.583078816,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1941385216,
+      "windows_received_mono_ns": 393284236111700,
+      "run_id": "B_3_0",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 537594192343189,
+      "utc_ns": 1796244209297197669,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.585545196,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1937281024,
+      "windows_received_mono_ns": 393772092091100,
+      "run_id": "B_3_1",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 537267605130133,
+      "utc_ns": 1796243882709983815,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.586179072,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1939935232,
+      "windows_received_mono_ns": 393445507070500,
+      "run_id": "B_3_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535799155625196,
+      "utc_ns": 1796242414260478508,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.582601383,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1951535104,
+      "windows_received_mono_ns": 391977067221200,
+      "run_id": "C_1_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 536946754293546,
+      "utc_ns": 1796243561859146859,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.581410684,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1942515712,
+      "windows_received_mono_ns": 393124658258500,
+      "run_id": "C_2_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 537431926170698,
+      "utc_ns": 1796244047031024010,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.580694146,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1938485248,
+      "windows_received_mono_ns": 393609827386800,
+      "run_id": "C_3_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 534965614287456,
+      "utc_ns": 1796241580719141935,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.581118091,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1980264448,
+      "windows_received_mono_ns": 391143531990700,
+      "run_id": "pilot_A_10",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535067600611037,
+      "utc_ns": 1796241682705465719,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.583478648,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1974857728,
+      "windows_received_mono_ns": 391245517553700,
+      "run_id": "pilot_A_100",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 534997223414109,
+      "utc_ns": 1796241612328268348,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.581868903,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1978175488,
+      "windows_received_mono_ns": 391175141285600,
+      "run_id": "pilot_A_50",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535136033074798,
+      "utc_ns": 1796241751137928111,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.581133589,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1973727232,
+      "windows_received_mono_ns": 391313949499000,
+      "run_id": "pilot_B_0",
+      "origin": "pi"
+    },
+    {
+      "kind": "worker_ready",
+      "pi_ns": 535211409791797,
+      "utc_ns": 1796241826514645054,
+      "host": {
+        "node": "lab",
+        "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+        "architecture": "aarch64",
+        "board_model": "Raspberry Pi 4 Model B Rev 1.5",
+        "python": "3.11.2",
+        "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+        "cpus": 4,
+        "memory_bytes": 3976183808,
+        "process_cpu_s": 0.58290622,
+        "process_rss_bytes": null,
+        "packages": {
+          "anoncreds": "0.2.3",
+          "cryptography": "46.0.3",
+          "psutil": null,
+          "scikit-learn": null
+        }
+      },
+      "disk_free_bytes": 1972523008,
+      "windows_received_mono_ns": 391389325689800,
+      "run_id": "pilot_B_6",
+      "origin": "pi"
+    }
+  ],
+  "observed_tls_peers": [
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 534669459382046,
+      "utc_ns": 1796241284564224433,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 390847378498500,
+      "run_id": "first_attempt_pilot_A_10",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 534783745468326,
+      "utc_ns": 1796241398850311287,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 390961663861900,
+      "run_id": "first_attempt_pilot_A_100",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 534705940731173,
+      "utc_ns": 1796241321045574004,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 390883859620100,
+      "run_id": "first_attempt_pilot_A_50",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535425312526870,
+      "utc_ns": 1796242040417369868,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391603226113800,
+      "run_id": "A_1_10",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535360075122937,
+      "utc_ns": 1796241975179965472,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391537989272900,
+      "run_id": "A_1_100",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535283019767064,
+      "utc_ns": 1796241898124609914,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391460934797800,
+      "run_id": "A_1_50",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535545071343499,
+      "utc_ns": 1796242160176186534,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391722984011800,
+      "run_id": "A_2_10",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535482372478612,
+      "utc_ns": 1796242097477321665,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391660285941800,
+      "run_id": "A_2_100",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535579818793027,
+      "utc_ns": 1796242194923635488,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391757731540000,
+      "run_id": "A_2_50",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535626265388827,
+      "utc_ns": 1796242241370231621,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391804177733800,
+      "run_id": "A_3_10",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535732072269529,
+      "utc_ns": 1796242347177112305,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391909983802500,
+      "run_id": "A_3_100",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535660647819779,
+      "utc_ns": 1796242275752662462,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391838559993300,
+      "run_id": "A_3_50",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 536127923079944,
+      "utc_ns": 1796242743027922905,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 392305832100500,
+      "run_id": "B_1_0",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535960826575039,
+      "utc_ns": 1796242575931417667,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 392138736683400,
+      "run_id": "B_1_1",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 536298180806918,
+      "utc_ns": 1796242913285649397,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 392476088729200,
+      "run_id": "B_1_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 536458633258612,
+      "utc_ns": 1796243073738101499,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 392636540047300,
+      "run_id": "B_2_0",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 536617919063958,
+      "utc_ns": 1796243233023907048,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 392795824968000,
+      "run_id": "B_2_1",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 536783185232455,
+      "utc_ns": 1796243398290075287,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 392961089771100,
+      "run_id": "B_2_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 537106849621510,
+      "utc_ns": 1796243721954464527,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 393284751785900,
+      "run_id": "B_3_0",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 537594721125177,
+      "utc_ns": 1796244209825968212,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 393772620324000,
+      "run_id": "B_3_1",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 537268124064381,
+      "utc_ns": 1796243883228907249,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 393446025515500,
+      "run_id": "B_3_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535799604737122,
+      "utc_ns": 1796242414709580046,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391977515918000,
+      "run_id": "C_1_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 536947257826594,
+      "utc_ns": 1796243562362669092,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 393125161363400,
+      "run_id": "C_2_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 537432415755987,
+      "utc_ns": 1796244047520598929,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 393610316303500,
+      "run_id": "C_3_6",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 534966048180465,
+      "utc_ns": 1796241581153023333,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391143965516400,
+      "run_id": "pilot_A_10",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535068985404302,
+      "utc_ns": 1796241684090247114,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391246901670000,
+      "run_id": "pilot_A_100",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 534998003001211,
+      "utc_ns": 1796241613107843653,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391175920140100,
+      "run_id": "pilot_A_50",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535136458290812,
+      "utc_ns": 1796241751563133162,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391314374354500,
+      "run_id": "pilot_B_0",
+      "origin": "pi"
+    },
+    {
+      "kind": "gateway_verified",
+      "pi_ns": 535211812808763,
+      "utc_ns": 1796241826917651428,
+      "observed_client_ip": "192.0.2.10",
+      "tls": "TLSv1.3",
+      "windows_received_mono_ns": 391389727935400,
+      "run_id": "pilot_B_6",
+      "origin": "pi"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+x-common: &common
+  build: .
+  volumes:
+    - ./results_docker:/app/results_docker
+
+services:
+  quick:
+    <<: *common
+    environment:
+      CPU_LIMIT: host
+      MEMORY_LIMIT: host
+    command: >
+      sh -c "python -m pytest -q &&
+      python run_experiment.py --config configs/quick.json --output results_docker/quick &&
+      python analyze_results.py --input results_docker/quick/raw_metrics.csv --output results_docker/quick"
+
+  paper:
+    <<: *common
+    profiles: ["paper"]
+    environment:
+      CPU_LIMIT: host
+      MEMORY_LIMIT: host
+    command: >
+      sh -c "python run_experiment.py --config configs/paper.json --output results_docker/paper &&
+      python analyze_results.py --input results_docker/paper/raw_metrics.csv --output results_docker/paper"
+
+  resource-r0:
+    <<: *common
+    profiles: ["resource"]
+    cpus: 2.0
+    mem_limit: 1024m
+    environment:
+      CPU_LIMIT: "2.0"
+      MEMORY_LIMIT: "1024m"
+    command: >
+      sh -c "python run_experiment.py --config configs/resource.json --output results_docker/resource_r0 &&
+      python analyze_results.py --input results_docker/resource_r0/raw_metrics.csv --output results_docker/resource_r0"
+
+  resource-r1:
+    <<: *common
+    profiles: ["resource"]
+    cpus: 1.0
+    mem_limit: 512m
+    environment:
+      CPU_LIMIT: "1.0"
+      MEMORY_LIMIT: "512m"
+    command: >
+      sh -c "python run_experiment.py --config configs/resource.json --output results_docker/resource_r1 &&
+      python analyze_results.py --input results_docker/resource_r1/raw_metrics.csv --output results_docker/resource_r1"
+
+  resource-r2:
+    <<: *common
+    profiles: ["resource"]
+    cpus: 0.5
+    mem_limit: 256m
+    environment:
+      CPU_LIMIT: "0.5"
+      MEMORY_LIMIT: "256m"
+    command: >
+      sh -c "python run_experiment.py --config configs/resource.json --output results_docker/resource_r2 &&
+      python analyze_results.py --input results_docker/resource_r2/raw_metrics.csv --output results_docker/resource_r2"
+
+  resource-r3:
+    <<: *common
+    profiles: ["resource"]
+    cpus: 0.25
+    mem_limit: 256m
+    environment:
+      CPU_LIMIT: "0.25"
+      MEMORY_LIMIT: "256m"
+    command: >
+      sh -c "python run_experiment.py --config configs/resource.json --output results_docker/resource_r3 &&
+      python analyze_results.py --input results_docker/resource_r3/raw_metrics.csv --output results_docker/resource_r3"

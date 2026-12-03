@@ -1,0 +1,30 @@
+{
+  "pi_free_bytes": 149483520,
+  "pi_preflight": "149483520\ndrwx------ 7 along along  4096 Dec  2 19:43 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc\n-rw------- 1 along along 21953 Dec  2 19:41 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc/holder.json\ndrwx------ 2 along along  4096 Dec  2 19:42 /home/lab/RBVP_RAC/phase3_20261202_TTiZUc/tls\n6fc808b8005163d9f7b0d20add935178f698c8ae2d6dbba71cb33161365036f2  /home/lab/RBVP_RAC/phase1_20261202_7zj3k2/ORIGINAL.sha256\naarch64\nPython 3.11.2\n",
+  "pi_p3": "/home/lab/RBVP_RAC/phase3_20261202_TTiZUc",
+  "pi_p4": "/home/lab/RBVP_RAC/phase4_OyLoPx",
+  "windows": {
+    "node": "lab",
+    "os": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "board_model": "",
+    "python": "3.12.14",
+    "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+    "cpus": 16,
+    "memory_bytes": 29734412288,
+    "process_cpu_s": 0.328125,
+    "process_rss_bytes": 34332672,
+    "packages": {
+      "anoncreds": "0.2.3",
+      "cryptography": "46.0.3",
+      "psutil": "7.1.3",
+      "scikit-learn": "1.7.2"
+    }
+  },
+  "p4_pins": {
+    "phase4.py": "c3a4451d4828277589a14fe019bf50ea4c615eb1147dd738168ce1b0815a1ab0",
+    "exposure_holder.py": "2af3705a2eca7390e2df1d4109dc3402b49f3bafc4e8e31f76d9d0a048710aa3",
+    "exposure_services.py": "76467839e3550254347f70f7513bfabb644eed5f51f64dfdade072e72ed4690f",
+    "run_exposure.py": "6c9146ac1a648a1eff550b626274fdfba375567b6320fbe7532bf1ae0ac1af73"
+  }
+}

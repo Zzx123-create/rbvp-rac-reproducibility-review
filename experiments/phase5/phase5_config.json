@@ -1,0 +1,304 @@
+{
+  "runs": [
+    {
+      "run_id": "first_attempt_pilot_A_10",
+      "stage": "pilot_first_attempt",
+      "suite": "single",
+      "n": 10,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 29
+    },
+    {
+      "run_id": "first_attempt_pilot_A_100",
+      "stage": "pilot_first_attempt",
+      "suite": "single",
+      "n": 100,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 29
+    },
+    {
+      "run_id": "first_attempt_pilot_A_50",
+      "stage": "pilot_first_attempt",
+      "suite": "single",
+      "n": 50,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 29
+    },
+    {
+      "run_id": "A_1_10",
+      "stage": "formal",
+      "suite": "single",
+      "n": 10,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 1164072850
+    },
+    {
+      "run_id": "A_1_100",
+      "stage": "formal",
+      "suite": "single",
+      "n": 100,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 1332674948
+    },
+    {
+      "run_id": "A_1_50",
+      "stage": "formal",
+      "suite": "single",
+      "n": 50,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 751014178
+    },
+    {
+      "run_id": "A_2_10",
+      "stage": "formal",
+      "suite": "single",
+      "n": 10,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 561273372
+    },
+    {
+      "run_id": "A_2_100",
+      "stage": "formal",
+      "suite": "single",
+      "n": 100,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 1561938367
+    },
+    {
+      "run_id": "A_2_50",
+      "stage": "formal",
+      "suite": "single",
+      "n": 50,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 401385220
+    },
+    {
+      "run_id": "A_3_10",
+      "stage": "formal",
+      "suite": "single",
+      "n": 10,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 1894380840
+    },
+    {
+      "run_id": "A_3_100",
+      "stage": "formal",
+      "suite": "single",
+      "n": 100,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 1816747609
+    },
+    {
+      "run_id": "A_3_50",
+      "stage": "formal",
+      "suite": "single",
+      "n": 50,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 646099481
+    },
+    {
+      "run_id": "B_1_0",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 0,
+      "duration": 140,
+      "backoff_ms": 0,
+      "seed": 1691762289
+    },
+    {
+      "run_id": "B_1_1",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 1,
+      "duration": 140,
+      "backoff_ms": 0,
+      "seed": 564227440
+    },
+    {
+      "run_id": "B_1_6",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 6,
+      "duration": 140,
+      "backoff_ms": 0,
+      "seed": 151001869
+    },
+    {
+      "run_id": "B_2_0",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 0,
+      "duration": 140,
+      "backoff_ms": 0,
+      "seed": 162089363
+    },
+    {
+      "run_id": "B_2_1",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 1,
+      "duration": 140,
+      "backoff_ms": 0,
+      "seed": 1934269317
+    },
+    {
+      "run_id": "B_2_6",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 6,
+      "duration": 140,
+      "backoff_ms": 0,
+      "seed": 7965639
+    },
+    {
+      "run_id": "B_3_0",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 0,
+      "duration": 140,
+      "backoff_ms": 0,
+      "seed": 1080650041
+    },
+    {
+      "run_id": "B_3_1",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 1,
+      "duration": 140,
+      "backoff_ms": 0,
+      "seed": 1125170800
+    },
+    {
+      "run_id": "B_3_6",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 6,
+      "duration": 140,
+      "backoff_ms": 0,
+      "seed": 1183824677
+    },
+    {
+      "run_id": "C_1_6",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 6,
+      "duration": 140,
+      "backoff_ms": 750,
+      "seed": 1894089308
+    },
+    {
+      "run_id": "C_2_6",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 6,
+      "duration": 140,
+      "backoff_ms": 750,
+      "seed": 1890783132
+    },
+    {
+      "run_id": "C_3_6",
+      "stage": "formal",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 6,
+      "duration": 140,
+      "backoff_ms": 750,
+      "seed": 1415872059
+    },
+    {
+      "run_id": "pilot_A_10",
+      "stage": "pilot",
+      "suite": "single",
+      "n": 10,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 29
+    },
+    {
+      "run_id": "pilot_A_100",
+      "stage": "pilot",
+      "suite": "single",
+      "n": 100,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 29
+    },
+    {
+      "run_id": "pilot_A_50",
+      "stage": "pilot",
+      "suite": "single",
+      "n": 50,
+      "hz": 0,
+      "duration": 0,
+      "backoff_ms": 0,
+      "seed": 29
+    },
+    {
+      "run_id": "pilot_B_0",
+      "stage": "pilot",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 0,
+      "duration": 56,
+      "backoff_ms": 0,
+      "seed": 29
+    },
+    {
+      "run_id": "pilot_B_6",
+      "stage": "pilot",
+      "suite": "frequency",
+      "n": 10,
+      "hz": 6,
+      "duration": 36,
+      "backoff_ms": 0,
+      "seed": 29
+    }
+  ],
+  "attrs_per_VC": 8,
+  "registry_capacity": 1000,
+  "physical_pi_count": 1,
+  "holder_auth_workers": 4,
+  "holder_access_workers": 12,
+  "demand_period_ms": 1000,
+  "read_deadline_ms": 800,
+  "5C_backoff_distribution": "uniform [0, 750 ms], only registry-triggered reauth",
+  "CI95_method": "exact run-level percentile bootstrap over all n^n independent-run resamples; descriptive for n=3",
+  "statistic_p95": "nearest rank ceil(.95 n); across-run summary of within-run percentiles where specified"
+}
